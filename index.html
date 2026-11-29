@@ -4934,10 +4934,12 @@
             offers.sort((a, b) => a.v - b.v);
             const lo = offers[0], hi = offers[offers.length - 1];
             // 1) Two shops, clear gap: "Shop A charges X, Shop B charges Y".
-            // A gap of more than 1.8x is almost always two different products
-            // matched as one (e.g. a gift pack), so never share it as a deal.
+            // A gap of more than 2.5x is almost always two different products
+            // matched as one (e.g. a gift pack or a case), so never share it.
+            // (Was 1.8x; raised 2026-11-29: Belvedere 75cl really is 39.600 at
+            // BMMI and 77.760 at A&E, checked on A&E's own page.)
             const gap = hi.v - lo.v;
-            if (offers.length >= 2 && gap >= 0.5 && hi.v <= 1.8 * lo.v) return { kind: "shops", lo, hi, saving: gap };
+            if (offers.length >= 2 && gap >= 0.5 && hi.v <= 2.5 * lo.v) return { kind: "shops", lo, hi, saving: gap };
             // 2) Otherwise (2026-11-29, John couldn't find the button: only 1
             // of 51 drops had two shops): this week against last week.
             const prev = Number(prod.price_last_seen);
