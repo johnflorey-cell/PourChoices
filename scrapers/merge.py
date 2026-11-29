@@ -491,6 +491,23 @@ def extract_pack_count(name):
     return 1
 
 
+# Whisky type clash (2026-11-29): "blended", "single malt" and "malt" are
+# GENERIC_WORDS (one shop prints them, another leaves them out), so a
+# blend and a single malt of the same brand could reduce to the same
+# words: GBI's "Akashi Blended Japanese Whisky 50cl" (20.000) was merged
+# with BMMI's "Akashi Japanese Single Malt Whisky 50cl" (52.900). When ONE
+# name says blended and the OTHER says single malt (or pure/blended malt
+# vs grain), they are never the same bottle.
+_BLEND_RE = re.compile(r"\bblend(?:ed)?\b", re.IGNORECASE)
+_SINGLE_MALT_RE = re.compile(r"\bsingle\s+malt\b", re.IGNORECASE)
+
+
+def whisky_type_conflict(name_a, name_b):
+    a_blend, b_blend = bool(_BLEND_RE.search(name_a)), bool(_BLEND_RE.search(name_b))
+    a_sm, b_sm = bool(_SINGLE_MALT_RE.search(name_a)), bool(_SINGLE_MALT_RE.search(name_b))
+    return (a_blend and b_sm and not a_sm) or (b_blend and a_sm and not b_sm)
+
+
 def words_conflict(sig_words_a, sig_words_b):
     """True when the two names' significant-word sets aren't identical --
     either a word was swapped for a different one ("Johnnie Walker Black
@@ -768,6 +785,8 @@ def cluster(retailer_items):
                 # only two names that reduce to the identical significant-
                 # word set (after generic words and age phrasing are
                 # normalised away) are treated as the same product.
+                continue
+            if whisky_type_conflict(item_a.get("name", ""), item_b.get("name", "")):
                 continue
             if sizes_conflict(item_a["_size_ml"], item_b["_size_ml"]):
                 # Same-ish name, but a 75cl bottle and a 1L bottle are not
