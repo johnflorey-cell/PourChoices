@@ -168,6 +168,7 @@ ul.list{list-style:none;padding:0;margin:0}ul.list li{padding:9px 0;border-botto
 ul.list li span{color:#34d399;white-space:nowrap;font-weight:600}
 .cats a{display:inline-block;margin:4px 6px 4px 0;padding:6px 12px;border:1px solid #374151;border-radius:999px;text-decoration:none;color:#e5e7eb;font-size:13px}
 .pill{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;background:#064e3b;color:#6ee7b7}
+h3{font-size:14px;margin:14px 0 4px;color:#e5e7eb}.scroll{overflow-x:auto}table.small th,table.small td{font-size:12px;padding:8px 5px}td.best{color:#34d399;font-weight:700}
 footer{max-width:820px;margin:24px auto 0;padding:16px;font-size:11px;color:#9ca3af;border-top:1px solid #1f2937}
 """
 
@@ -206,7 +207,7 @@ def page(title: str, description: str, path: str, body: str, jsonld: list | None
 <footer>
 For adults aged 21 and over who are permitted to buy alcohol in Bahrain.
 Pour Choices is an independent price-comparison directory, not a retail site. We are not affiliated with, authorized or endorsed by BMMI, African &amp; Eastern, GBI Express or NHSC. We do not sell, store, handle or deliver alcohol and we are not a party to any purchase. Any purchase must be made directly with the retailer. Prices are for information only and may have changed since they were checked; always confirm the price with the retailer before buying.
-<br><br><a href="/">Open the Pour Choices app</a> · <a href="/prices/">All prices</a>
+<br><br><a href="/">Open the Pour Choices app</a> · <a href="/prices/">All prices</a> · <a href="/prices/alcohol-prices-in-bahrain/">Alcohol prices in Bahrain</a>
 </footer>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "1973b245e38f4379a2d1729e20b2b3db"}}'></script><!-- End Cloudflare Web Analytics -->
 </body>
@@ -341,6 +342,7 @@ def index_page(cats: list[tuple[str, str, int]], total: int, checked: str) -> st
 so you can see which shop is cheapest before you buy. It is the easy way to check drinks and alcohol prices
 in Bahrain for beer, wine, whisky, gin, vodka and rum. {total} products in stock today.
 Prices checked {esc(checked)}.</p>
+<p><a href="/prices/alcohol-prices-in-bahrain/"><b>Alcohol prices in Bahrain this week: beer, wine and whisky by shop</b></a></p>
 <div class="cats">{links}</div>
 <a class="btn" href="/">Open the Pour Choices app</a>
 """
@@ -398,6 +400,248 @@ charges and minimum orders included. Free to use.</p>
                         "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq],
     }]
     return page(title, desc, PARTY_PLANNER_PATH, body, ld)
+
+
+# ---------------------------------------------------------------- alcohol prices page
+
+# Added 2026-11-29 for the Google search "alcohol prices in Bahrain": one
+# plain page answering it directly with this week's real numbers (what a
+# case of beer, a bottle of wine and a bottle of whisky cost at each shop).
+# It lives under prices/ so the weekly run rebuilds and commits it with the
+# rest. Everything on it is worked out from products.json each run.
+ALCOHOL_PAGE_PATH = "/prices/alcohol-prices-in-bahrain/"
+CASE_LITRES = 24 * 0.33   # "a case of beer" = 24 x 33cl
+
+_NOT_BEER = re.compile(r"\b0\.0|\b0%|alcohol[- ]free|non[- ]?alc|\bcero\b|\bzero\b|cider|cidre|perry", re.I)
+_STRONG = re.compile(r"strong|(?<![\d.])(\d{1,2}(?:\.\d)?)\s*%", re.I)
+
+POPULAR = {
+    "whisky": [r"johnnie walker red label", r"johnnie walker black label", r"jack daniel'?s old no", r"chivas regal 12",
+               r"\bjameson\b", r"famous grouse", r"ballantine'?s finest", r"glenfiddich 12", r"black ?& ?white", r"\bj ?& ?b\b"],
+    "wine": [r"jacob'?s creek", r"yellow ?tail", r"casillero del diablo", r"\bhardys\b", r"\bgallo\b", r"lindeman",
+             r"barefoot", r"\bfrontera\b", r"mateus", r"campo viejo"],
+}
+
+
+def _is_strong(name: str) -> bool:
+    for m in _STRONG.finditer(name):
+        if m.group(1) is None:
+            return True                      # the word "strong"
+        try:
+            if float(m.group(1)) >= 7:
+                return True
+        except ValueError:
+            pass
+    return False
+
+
+def _kind(p: dict) -> str | None:
+    """beer / wine / whisky for this page, or None."""
+    v = p.get("volume_litres") or 0
+    cat, name = p.get("category"), p.get("name", "")
+    if cat == "Beer" and v and not _NOT_BEER.search(name) and not _is_strong(name):
+        return "beer"
+    if cat == "Wine" and abs(v - 0.75) < 0.011:
+        return "wine"
+    if cat == "Whisky" and 0.69 <= v <= 0.76:
+        return "whisky"
+    return None
+
+
+def _shop_price(p: dict, key: str) -> float | None:
+    v = p.get(key)
+    try:
+        v = float(v)
+    except (TypeError, ValueError):
+        return None
+    return v if v > 0 and p.get(f"{key}_in_stock") else None
+
+
+def _median(xs: list[float]) -> float:
+    xs = sorted(xs)
+    n = len(xs)
+    return xs[n // 2] if n % 2 else (xs[n // 2 - 1] + xs[n // 2]) / 2
+
+
+def alcohol_prices_page(live: list[dict], slugs: dict[str, str], checked: str) -> str:
+    def plink(p):
+        s = slugs.get(p["name"])
+        return f'<a href="/price/{s}/">{esc(p["name"])}</a>' if s else esc(p["name"])
+
+    by_kind: dict[str, list[dict]] = {"beer": [], "wine": [], "whisky": []}
+    for p in live:
+        k = _kind(p)
+        if k:
+            by_kind[k].append(p)
+
+    # The comparable price: per case of 24 x 33cl for beer, per bottle otherwise.
+    def value(kind, p, key):
+        v = _shop_price(p, key)
+        if v is None:
+            return None
+        return v / float(p["volume_litres"]) * CASE_LITRES if kind == "beer" else v
+
+    stats = {}
+    for kind, items in by_kind.items():
+        per_shop = {}
+        for key, label in SHOPS:
+            vals = [(value(kind, p, key), p) for p in items]
+            vals = [(v, p) for v, p in vals if v is not None]
+            vals.sort(key=lambda t: t[0])
+            per_shop[key] = vals
+        everything = [v for vals in per_shop.values() for v, _ in vals]
+        stats[kind] = (per_shop, everything)
+
+    def shop_table(kind, unit_note):
+        per_shop, _ = stats[kind]
+        rows = []
+        for key, label in SHOPS:
+            vals = per_shop[key]
+            if not vals:
+                rows.append(f'<tr><td>{esc(label)}</td><td class="oos" colspan="2">No price found this week</td></tr>')
+                continue
+            v, p = vals[0]
+            actual = _shop_price(p, key)
+            extra = f'<div class="pl">{bhd(actual)} BHD as sold</div>' if kind == "beer" and abs(actual - v) > 0.0005 else ""
+            typical = bhd(_median([x for x, _ in vals])) + " BHD" if len(vals) >= 5 else '<span class="oos">Too few to say</span>'
+            rows.append(f'<tr><td>{esc(label)}<div class="pl">{len(vals)} to choose from</div></td>'
+                        f'<td><b>{bhd(v)} BHD</b>{extra}<div class="pl">{plink(p)}</div></td><td>{typical}</td></tr>')
+        return (f'<table><thead><tr><th>Shop</th><th>Cheapest {unit_note}</th><th>Typical</th></tr></thead>'
+                f'<tbody>{"".join(rows)}</tbody></table>')
+
+    def popular_table(kind):
+        pats = [re.compile(x, re.I) for x in POPULAR.get(kind, [])]
+        picks = []
+        for pat in pats:
+            cands = []
+            for p in by_kind[kind]:
+                if not pat.search(p["name"]):
+                    continue
+                prices = [_shop_price(p, k) for k, _ in SHOPS]
+                got = [x for x in prices if x is not None]
+                # 2+ shops, and no wild spread (a wrong size or a mis-match)
+                if len(got) >= 2 and max(got) <= 1.8 * min(got):
+                    cands.append((-len(got), min(got), p, prices))
+            if cands:
+                cands.sort(key=lambda t: (t[0], t[1]))
+                picks.append(cands[0])
+            if len(picks) >= 6:
+                break
+        if not picks:
+            return ""
+        head = "".join(f"<th>{esc(l if k != 'ae' else 'A&E')}</th>" for k, l in SHOPS)
+        rows = []
+        for _, low, p, prices in picks:
+            cells = "".join(
+                (f'<td class="best">{bhd(x)}</td>' if x == low else f"<td>{bhd(x)}</td>") if x is not None
+                else '<td class="oos">-</td>' for x in prices)
+            rows.append(f"<tr><td>{plink(p)}</td>{cells}</tr>")
+        return (f'<h3>The same bottle at each shop (BHD)</h3><div class="scroll"><table class="small"><thead><tr><th>Bottle</th>{head}</tr></thead>'
+                f'<tbody>{"".join(rows)}</tbody></table></div>'), picks
+
+    def cheapest_overall(kind):
+        per_shop, _ = stats[kind]
+        best = None
+        for key, label in SHOPS:
+            if per_shop[key] and (best is None or per_shop[key][0][0] < best[0]):
+                best = (per_shop[key][0][0], per_shop[key][0][1], label)
+        return best
+
+    # Which shop is cheapest most often, over everything sold at 2+ shops.
+    wins = {label: 0 for _, label in SHOPS}
+    compared = 0
+    for p in live:
+        b = buyable(p)
+        if len(b) >= 2 and b[0]["price"] < b[1]["price"]:
+            wins[b[0]["shop"]] += 1
+            compared += 1
+    win_order = sorted(wins.items(), key=lambda t: -t[1])
+
+    faq = []
+    sections = []
+    for kind, title, unit_note, intro in [
+        ("beer", "How much is a case of beer in Bahrain?", "case (24 × 33cl)",
+         "To compare fairly, every beer is priced as a case of 24 × 33cl cans or bottles (about 7.9 litres), "
+         "whatever size it is sold in. Strong beers (7% and over), alcohol-free beer and cider are left out."),
+        ("wine", "How much is a bottle of wine in Bahrain?", "75cl bottle",
+         "Red, white and rosé wine in standard 75cl bottles. Boxed wine and sparkling wine are not included."),
+        ("whisky", "How much is a bottle of whisky in Bahrain?", "70cl or 75cl bottle",
+         "Every whisky sold in a standard 70cl or 75cl bottle, from the cheapest blends to single malts."),
+    ]:
+        per_shop, everything = stats[kind]
+        if not everything:
+            continue
+        low = cheapest_overall(kind)
+        typical = _median(everything) if len(everything) >= 5 else None
+        pop = popular_table(kind) if kind in POPULAR else ""
+        pop_html, picks = pop if pop else ("", [])
+        key_of = {l: k for k, l in SHOPS}
+        as_sold = _shop_price(low[1], key_of[low[2]])
+        if kind == "beer" and as_sold is not None and abs(as_sold - low[0]) > 0.0005:
+            answer = (f"This week the cheapest beer works out at {bhd(low[0])} BHD for 24 × 33cl "
+                      f"({low[1]['name']} at {low[2]}, {bhd(as_sold)} BHD as sold)")
+        else:
+            answer = (f"This week the cheapest {unit_note} we found is {bhd(low[0])} BHD "
+                      f"({low[1]['name']} at {low[2]})")
+        answer += (f", and a typical one costs about {round(typical)} BHD." if typical else ".")
+        if picks:
+            _, plow, pp, pprices = picks[0]
+            answer += f" A popular choice, {pp['name']}, costs from {bhd(plow)} BHD."
+        faq.append((title, answer))
+        sections.append(f"<h2>{esc(title)}</h2><p>{esc(answer)}</p><p class=\"crumbs\">{esc(intro)}</p>"
+                        f"{shop_table(kind, unit_note)}{pop_html}")
+
+    if compared:
+        top, n = win_order[0]
+        cheapest_answer = (f"It depends on the drink. Of the {compared} drinks sold at more than one shop this week, "
+                           f"{top} was cheapest for {n}, "
+                           + ", ".join(f"{l} for {c}" for l, c in win_order[1:-1])
+                           + f" and {win_order[-1][0]} for {win_order[-1][1]}. "
+                           "So it pays to check before you buy.")
+        faq.append(("Which shop has the cheapest alcohol in Bahrain?", cheapest_answer))
+        sections.append(f"<h2>Which shop has the cheapest alcohol in Bahrain?</h2><p>{esc(cheapest_answer)}</p>")
+
+    faq.append(("Where can I buy alcohol in Bahrain?",
+                "Pour Choices compares the four shops that sell alcohol to take home in Bahrain: BMMI, "
+                "African & Eastern, GBI Express and NHSC. Bahrain Duty Free also sells alcohol at the airport."))
+
+    desc_bits = [f"{t.split('much is ')[1].replace(' in Bahrain?', '')} from {bhd(cheapest_overall(k)[0])} BHD"
+                 for k, t in [("beer", "How much is a case of beer in Bahrain?"),
+                              ("wine", "How much is a bottle of wine in Bahrain?"),
+                              ("whisky", "How much is a bottle of whisky in Bahrain?")]
+                 if stats[k][1]]
+    desc = ("Alcohol prices in Bahrain this week: " + ", ".join(desc_bits)
+            + ". Compared across BMMI, African & Eastern, GBI Express and NHSC, updated every week.")
+
+    body = f"""
+<p class="crumbs"><a href="/prices/">All prices</a> › Alcohol prices in Bahrain</p>
+<h1>Alcohol prices in Bahrain this week</h1>
+<p class="lead">What a case of beer, a bottle of wine and a bottle of whisky really cost in Bahrain, shop by shop.
+Pour Choices checks the prices at BMMI, African &amp; Eastern, GBI Express and NHSC every week. Only drinks in stock
+are counted. "Typical" is the middle price of everything that shop has in stock. Prices checked {esc(checked)}.</p>
+<a class="btn" href="/">Compare every drink in the Pour Choices app</a>
+{''.join(sections)}
+<h2>Where can I buy alcohol in Bahrain?</h2><p>{esc(faq[-1][1])}</p>
+<a class="btn" href="/">Find the cheapest shop for your drink</a>
+<p class="crumbs">Browse by type: <a href="/prices/beer-cider/">beer</a>, <a href="/prices/wine/">wine</a>,
+<a href="/prices/whisky/">whisky</a>, <a href="/prices/gin/">gin</a>, <a href="/prices/vodka/">vodka</a>,
+<a href="/prices/rum/">rum</a>.</p>
+"""
+    ld = [{
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [{"@type": "Question", "name": q,
+                        "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq],
+    }, {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "All prices", "item": f"{SITE}/prices/"},
+            {"@type": "ListItem", "position": 2, "name": "Alcohol prices in Bahrain", "item": SITE + ALCOHOL_PAGE_PATH},
+        ],
+    }]
+    return page("Alcohol Prices in Bahrain This Week: Beer, Wine & Whisky by Shop | Pour Choices",
+                desc[:300], ALCOHOL_PAGE_PATH, body, ld)
 
 
 # ---------------------------------------------------------------- main
@@ -474,6 +718,11 @@ def main() -> int:
         cat_summary.append((cat_slug, cat_name, len(items)))
 
     (ROOT / "prices" / "index.html").write_text(index_page(cat_summary, len(live), checked), encoding="utf-8")
+
+    ap = ROOT / ALCOHOL_PAGE_PATH.strip("/") / "index.html"
+    ap.parent.mkdir(parents=True, exist_ok=True)
+    ap.write_text(alcohol_prices_page(live, slugs, checked), encoding="utf-8")
+    urls.insert(3, SITE + ALCOHOL_PAGE_PATH)
 
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

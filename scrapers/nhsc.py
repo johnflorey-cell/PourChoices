@@ -64,9 +64,15 @@ BASE = "https://www.nhscbahrain.com"
 # back to guessing from the product's own name).
 CATEGORY_URLS = [
     (f"{BASE}/Spirits-NHSC-bahrain?limit=100", None),
-    (f"{BASE}/Beers-nhsc-bahrain/beers-and-ciders-nhsc-bahrain?limit=100", "Beer"),
+    # 2026-11-29: NHSC's "Beers & Ciders" sub-page is now empty (0 products)
+    # and its beers sit under "Strong Beer"; the parent Beers page lists every
+    # beer and cider together, so read that (all labelled Beer, which the
+    # app shows as Beer & Cider). The old wines-wine/sparkling address no longer exists;
+    # NHSC's Champagne and Sparkling Wine pages replace it.
+    (f"{BASE}/Beers-nhsc-bahrain?limit=100", "Beer"),
     (f"{BASE}/wines-wine?limit=100", "Wine"),
-    (f"{BASE}/wines-wine/sparkling?limit=100", "Champagne"),
+    (f"{BASE}/Champagne-nhsc-bahrain?limit=100", "Champagne"),
+    (f"{BASE}/Sparkling-Wine?limit=100", "Champagne"),
 ]
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 
