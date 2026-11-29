@@ -4928,6 +4928,9 @@
         // Phones that can share pictures get the picture plus a message with
         // a link; others see the picture to save and the message to send.
         const DEAL_FULL_NAMES = { bmmi: "BMMI", ae: "A&E", gbi: "GBI Express", nhsc: "NHSC" };
+        // Same bottle checked on both shops' sites despite a gap over 2.5x.
+        const CHECKED_BIG_GAPS = new Set([
+        ]);
         function dealInfo(prod) {
             const offers = RETAILER_KEYS.map(k => ({ k, v: shopPrice(prod, k) })).filter(o => o.v !== null);
             if (!offers.length) return null;
@@ -4938,8 +4941,13 @@
             // matched as one (e.g. a gift pack or a case), so never share it.
             // (Was 1.8x; raised 2026-11-29: Belvedere 75cl really is 39.600 at
             // BMMI and 77.760 at A&E, checked on A&E's own page.)
+            // John's rule (2026-11-29): big gaps are the point of the app, so
+            // a gap over 2.5x is CHECKED on the shops' own sites, and when it
+            // really is the same bottle its name goes in CHECKED_BIG_GAPS and
+            // it is shared like any other deal. A mismatch gets fixed in
+            // merge.py instead (e.g. Akashi blended vs single malt).
             const gap = hi.v - lo.v;
-            if (offers.length >= 2 && gap >= 0.5 && hi.v <= 2.5 * lo.v) return { kind: "shops", lo, hi, saving: gap };
+            if (offers.length >= 2 && gap >= 0.5 && (hi.v <= 2.5 * lo.v || CHECKED_BIG_GAPS.has(prod.name))) return { kind: "shops", lo, hi, saving: gap };
             // 2) Otherwise (2026-11-29, John couldn't find the button: only 1
             // of 51 drops had two shops): this week against last week.
             const prev = Number(prod.price_last_seen);
