@@ -2510,7 +2510,7 @@
                         ${(!shouldBlur && dealInfo(prod)) ? `
                             <button onclick="shareDeal(${index})" class="mt-3 w-full flex items-center justify-center gap-2 min-h-[44px] bg-emeraldGlow text-obsidian font-extrabold text-[13px] rounded-xl active:scale-[0.98] transition">
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"></path><path d="M16 6l-4-4-4 4"></path><path d="M12 2v13"></path></svg>
-                                ${dealInfo(prod).kind === "week" ? `Share this price drop · ${Math.round(dealInfo(prod).saving / dealInfo(prod).prev * 100)}% off` : `Share this deal · save ${dealInfo(prod).saving.toFixed(3)} BHD`}
+                                ${escapeHTML(dealButtonText(dealInfo(prod)))}
                             </button>` : ""}
 
                         ${shouldBlur ? `
@@ -4945,12 +4945,32 @@
             const lo = offers[0], hi = offers[offers.length - 1];
             const checked = CHECKED_BIG_GAPS.has(prod.name);
             const gap = hi.v - lo.v;
-            if (offers.length >= 2 && gap > 0.0005 && (hi.v <= 2.5 * lo.v || checked)) return { kind: "shops", lo, hi, saving: gap };
+            if (offers.length >= 2 && gap > 0.0005 && (hi.v <= 2.5 * lo.v || checked)) return { kind: "shops", lo, hi, promo: prod[`${lo.k}_promo`] || null, saving: gap };
             const prev = Number(prod.price_last_seen);
+            // The shop's own crossed-out price and label (e.g. A&E "Friday
+            // Sale", read by the scraper from 2026-11-29) beat our own
+            // last-week figure: it is what the shopper sees on the shop's site.
+            const was = Number(prod[`${lo.k}_was`]);
+            const promo = prod[`${lo.k}_promo`] || null;
+            if (was > lo.v && (was <= 2.5 * lo.v || checked)) return { kind: "sale", lo, prev: was, promo, saving: was - lo.v };
             if (prod.price_trend === "down" && prev > lo.v && (prod.price_weeks_tracked || 0) >= 2 && (prev <= 2.5 * lo.v || checked)) {
-                return { kind: "week", lo, prev, saving: prev - lo.v };
+                return { kind: "week", lo, prev, promo, saving: prev - lo.v };
             }
             return null;
+        }
+        // What kind of deal it is, in the shop's own words where it has some
+        // (John 2026-11-29: say if it is a sale, a discount, a special offer).
+        function dealLabel(d) {
+            const shop = DEAL_FULL_NAMES[d.lo.k];
+            if (d.promo) return `${shop} ${d.promo}`;
+            if (d.kind === "sale") return `${shop} discount`;
+            if (d.kind === "week") return "price drop";
+            return "deal";
+        }
+        function dealButtonText(d) {
+            const pct = d.prev ? Math.round(d.saving / d.prev * 100) : 0;
+            if (d.kind === "shops") return `Share this ${dealLabel(d)} · save ${d.saving.toFixed(3)} BHD`;
+            return `Share this ${dealLabel(d)} · ${pct}% off`;
         }
         function dealLink(prod) {
             return "https://pour-choices.com/?q=" + encodeURIComponent(prod.name);
@@ -4988,7 +5008,7 @@
             if (logo) { const h = 96, w = h * (logo.naturalWidth || 255) / (logo.naturalHeight || 302); x.drawImage(logo, 76, 70, w, h); tx = 76 + w + 18; }
             x.fillStyle = "#FFFFFF"; x.font = font(800, 44); x.textBaseline = "middle"; x.fillText("POUR CHOICES", tx, 118);
             // "PRICE DROP" pill
-            x.font = font(800, 30); const pill = (d.kind === "week" || prod.price_trend === "down") ? "PRICE DROP" : "BEST PRICE", pw = x.measureText(pill).width + 44;
+            x.font = font(800, 30); const pill = d.promo ? d.promo.toUpperCase().slice(0, 18) : d.kind === "sale" ? "DISCOUNT" : (d.kind === "week" || prod.price_trend === "down") ? "PRICE DROP" : "BEST PRICE", pw = x.measureText(pill).width + 44;
             x.fillStyle = "#F59E0B"; x.beginPath(); x.roundRect(S - 80 - pw, 92, pw, 54, 27); x.fill();
             x.fillStyle = "#0F172A"; x.fillText(pill, S - 80 - pw + 22, 120);
             // product name
@@ -5004,7 +5024,10 @@
                 x.fillText(t, S - 80 - w, y);
                 if (!best) { x.fillRect(S - 80 - w, y - 17, w, 4); }
             };
-            if (d.kind === "week") {
+            if (d.kind === "sale") {
+                row(`${DEAL_FULL_NAMES[d.lo.k]} was`, d.prev, 610, false);
+                row(`${DEAL_FULL_NAMES[d.lo.k]} now`, d.lo.v, 700, true);
+            } else if (d.kind === "week") {
                 row("Last week", d.prev, 610, false);
                 row(DEAL_FULL_NAMES[d.lo.k] + " now", d.lo.v, 700, true);
             } else {
@@ -5014,7 +5037,7 @@
             // saving band
             x.fillStyle = "#10B981"; x.beginPath(); x.roundRect(80, 760, S - 160, 140, 28); x.fill();
             x.fillStyle = "#0F172A"; x.font = font(900, 76); x.textAlign = "center";
-            x.fillText("Save " + d.saving.toFixed(3) + " BHD", S / 2, 858);
+            x.fillText(d.kind === "shops" ? "Save " + d.saving.toFixed(3) + " BHD" : Math.round(d.saving / d.prev * 100) + "% off", S / 2, 858);
             x.textAlign = "left";
             // footer: price date + website
             const checked = (document.getElementById("last-updated") || {}).textContent || "";
@@ -5030,9 +5053,11 @@
             const prod = mockProducts[index];
             const d = prod && dealInfo(prod);
             if (!d) return;
-            const text = (d.kind === "week"
-                ? `Price drop: ${prod.name} is now ${d.lo.v.toFixed(3)} BHD at ${DEAL_FULL_NAMES[d.lo.k]}, down ${d.saving.toFixed(3)} BHD from last week.`
-                : `${prod.price_trend === "down" ? "Price drop" : "Best price"}: ${prod.name} is ${d.lo.v.toFixed(3)} BHD at ${DEAL_FULL_NAMES[d.lo.k]}, ${d.saving.toFixed(3)} BHD less than ${DEAL_FULL_NAMES[d.hi.k]}.`) + `\n${dealLink(prod)}`;
+            const pct = d.prev ? Math.round(d.saving / d.prev * 100) : 0;
+            const head = d.promo ? `${DEAL_FULL_NAMES[d.lo.k]} ${d.promo}` : d.kind === "shops" ? (prod.price_trend === "down" ? "Price drop" : "Best price") : d.kind === "sale" ? `${DEAL_FULL_NAMES[d.lo.k]} discount` : "Price drop";
+            const text = (d.kind === "shops"
+                ? `${head}: ${prod.name} is ${d.lo.v.toFixed(3)} BHD at ${DEAL_FULL_NAMES[d.lo.k]}, ${d.saving.toFixed(3)} BHD less than ${DEAL_FULL_NAMES[d.hi.k]}.`
+                : `${head}: ${prod.name} is now ${d.lo.v.toFixed(3)} BHD at ${DEAL_FULL_NAMES[d.lo.k]}, was ${d.prev.toFixed(3)} BHD (${pct}% off).`) + `\n${dealLink(prod)}`;
             let canvas = null, blob = null;
             try {
                 canvas = await drawDealPicture(prod, d);
