@@ -4930,14 +4930,22 @@
         const DEAL_FULL_NAMES = { bmmi: "BMMI", ae: "A&E", gbi: "GBI Express", nhsc: "NHSC" };
         function dealInfo(prod) {
             const offers = RETAILER_KEYS.map(k => ({ k, v: shopPrice(prod, k) })).filter(o => o.v !== null);
-            if (offers.length < 2) return null;
+            if (!offers.length) return null;
             offers.sort((a, b) => a.v - b.v);
             const lo = offers[0], hi = offers[offers.length - 1];
-            const saving = hi.v - lo.v;
+            // 1) Two shops, clear gap: "Shop A charges X, Shop B charges Y".
             // A gap of more than 1.8x is almost always two different products
             // matched as one (e.g. a gift pack), so never share it as a deal.
-            if (saving < 0.5 || hi.v > 1.8 * lo.v) return null;
-            return { lo, hi, saving };
+            const gap = hi.v - lo.v;
+            if (offers.length >= 2 && gap >= 0.5 && hi.v <= 1.8 * lo.v) return { kind: "shops", lo, hi, saving: gap };
+            // 2) Otherwise (2026-11-29, John couldn't find the button: only 1
+            // of 51 drops had two shops): this week against last week.
+            const prev = Number(prod.price_last_seen);
+            if (prod.price_trend === "down" && prev > 0) {
+                const drop = prev - lo.v;
+                if (drop >= 0.25 && prev <= 1.8 * lo.v) return { kind: "week", lo, prev, saving: drop };
+            }
+            return null;
         }
         function dealLink(prod) {
             return "https://pour-choices.com/?q=" + encodeURIComponent(prod.name);
@@ -4991,8 +4999,13 @@
                 x.fillText(t, S - 80 - w, y);
                 if (!best) { x.fillRect(S - 80 - w, y - 17, w, 4); }
             };
-            row(DEAL_FULL_NAMES[d.hi.k] + " charges", d.hi.v, 610, false);
-            row(DEAL_FULL_NAMES[d.lo.k] + " charges", d.lo.v, 700, true);
+            if (d.kind === "week") {
+                row("Last week", d.prev, 610, false);
+                row(DEAL_FULL_NAMES[d.lo.k] + " now", d.lo.v, 700, true);
+            } else {
+                row(DEAL_FULL_NAMES[d.hi.k] + " charges", d.hi.v, 610, false);
+                row(DEAL_FULL_NAMES[d.lo.k] + " charges", d.lo.v, 700, true);
+            }
             // saving band
             x.fillStyle = "#10B981"; x.beginPath(); x.roundRect(80, 760, S - 160, 140, 28); x.fill();
             x.fillStyle = "#0F172A"; x.font = font(900, 76); x.textAlign = "center";
@@ -5012,7 +5025,9 @@
             const prod = mockProducts[index];
             const d = prod && dealInfo(prod);
             if (!d) return;
-            const text = `Price drop: ${prod.name} is ${d.lo.v.toFixed(3)} BHD at ${DEAL_FULL_NAMES[d.lo.k]}, ${d.saving.toFixed(3)} BHD less than ${DEAL_FULL_NAMES[d.hi.k]}.\n${dealLink(prod)}`;
+            const text = (d.kind === "week"
+                ? `Price drop: ${prod.name} is now ${d.lo.v.toFixed(3)} BHD at ${DEAL_FULL_NAMES[d.lo.k]}, down ${d.saving.toFixed(3)} BHD from last week.`
+                : `Price drop: ${prod.name} is ${d.lo.v.toFixed(3)} BHD at ${DEAL_FULL_NAMES[d.lo.k]}, ${d.saving.toFixed(3)} BHD less than ${DEAL_FULL_NAMES[d.hi.k]}.`) + `\n${dealLink(prod)}`;
             let canvas = null, blob = null;
             try {
                 canvas = await drawDealPicture(prod, d);
