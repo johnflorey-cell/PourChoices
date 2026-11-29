@@ -935,6 +935,10 @@ def build_product_row(idx, cluster_map):
         # all (no item in this cluster), so the frontend can tell "carried
         # but out of stock" apart from "not carried here".
         row[f"{key}_in_stock"] = item.get("in_stock", True) if item else None
+        # The shop's own promotion label and crossed-out price, when its
+        # scraper read one (A&E/GBI, 2026-11-29), e.g. "Friday Sale", 38.660.
+        row[f"{key}_promo"] = item.get("promo") if item else None
+        row[f"{key}_was"] = item.get("was_bhd") if item else None
         row[f"{key}_url"] = (item.get("url") if item else None) or {
             "bmmi": "https://www.bmmishops.com",
             "ae": "https://www.africanandeastern.com",

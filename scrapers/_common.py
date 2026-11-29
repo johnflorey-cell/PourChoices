@@ -342,6 +342,34 @@ def guess_category(text):
     return guess_category_strict(text) or "Other Spirits"
 
 
+# Shop promotion labels (2026-11-29, John: the share button must say whether
+# a low price is a sale, a discount, a special offer...). A&E prints e.g.
+# "FRIDAY SALE" on the card above the name, then the sale price and the old
+# price ("BD 19.330  BD 38.660").
+PROMO_WORDS_RE = re.compile(r"\b(sale|offers?|promo(?:tion)?s?|deals?|discount(?:ed)?|special|clearance|bundle|bogof|buy \d+ get)\b", re.IGNORECASE)
+
+
+def extract_promo(text, name=None):
+    """The shop's own promotion label printed on the card ("Friday Sale",
+    "Special Offer"...), title-cased, or None."""
+    for line in (text or "").splitlines():
+        t = " ".join(line.split())
+        if not t or len(t) > 32 or (name and t.lower() == name.lower()):
+            continue
+        if PRICE_RE.search(t):
+            continue
+        if PROMO_WORDS_RE.search(t):
+            return t.title() if t.isupper() else t
+    return None
+
+
+def extract_was_price(text):
+    """The shop's crossed-out old price: the largest BD price on the card
+    when there are two or more different ones, else None."""
+    matches = sorted({float(m.replace(",", "")) for m in PRICE_RE.findall(text or "")})
+    return matches[-1] if len(matches) >= 2 else None
+
+
 def extract_price(text):
     """Return the smallest BD-style price found in a chunk of text, or None."""
     matches = [float(m.replace(",", "")) for m in PRICE_RE.findall(text)]

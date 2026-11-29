@@ -52,7 +52,7 @@ from urllib.parse import quote_plus
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _common import brand_search_terms, term_already_covered, extract_price, guess_category, write_json, polite_sleep, connect_browser, block_heavy_resources, read_cards, BrowserSession
+from _common import extract_promo, extract_was_price, brand_search_terms, term_already_covered, extract_price, guess_category, write_json, polite_sleep, connect_browser, block_heavy_resources, read_cards, BrowserSession
 
 from playwright.sync_api import sync_playwright
 
@@ -205,6 +205,7 @@ def scrape_term(session, term, debug=False, max_pages=None, url_for_page=None):
             if name and price is not None:
                 results.append({"name": name, "price_bhd": price, "in_stock": not out_of_stock,
                                  "url": href, "retailer": "GBI Express",
+                                 "promo": extract_promo(text, name), "was_bhd": extract_was_price(text),
                                  "category": guess_category(name)})
                 found_any = True
         if not found_any:
