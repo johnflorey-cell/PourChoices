@@ -33,7 +33,7 @@ HEADERS = {
     "Accept-Language": "en",
 }
 SLEEP_SECONDS = 2.0
-MAX_PAGES = 40  # safety stop; the list was 15 pages on 2026-11-09
+MAX_PAGES = 40  # safety stop; 5 pages of 90 on 2026-11-29
 
 
 def parse_page(html):
@@ -65,8 +65,15 @@ def parse_page(html):
     return items
 
 
+# 2026-11-29: the list's default order is now "new arrivals", which is not
+# stable from one page to the next, so pages overlapped and the 26 Nov run
+# stopped after 74 products. Sorted by price, 90 a page, every product came
+# through once each (418 on 29 Nov, checked in a browser), then empty pages.
+LIST_QUERY = "product_list_order=sort-by-price&product_list_limit=90"
+
+
 def page_url(n):
-    return BASE_URL if n == 1 else f"{BASE_URL}?p={n}"
+    return f"{BASE_URL}?{LIST_QUERY}" + (f"&p={n}" if n > 1 else "")
 
 
 def crawl(get_html):
