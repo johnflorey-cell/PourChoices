@@ -2507,7 +2507,7 @@
                             </button>
                         </div>
                         ${dutyFreeLineHTML(prod, shouldBlur)}
-                        ${(!shouldBlur && dealInfo(prod) && (dealInfo(prod).kind === "shops" || (activeCategory === "Drops" && !showFavouritesOnly && !showSharedOnly))) ? `
+                        ${(!shouldBlur && dealInfo(prod)) ? `
                             <button onclick="shareDeal(${index})" class="mt-3 w-full flex items-center justify-center gap-2 min-h-[44px] bg-emeraldGlow text-obsidian font-extrabold text-[13px] rounded-xl active:scale-[0.98] transition">
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"></path><path d="M16 6l-4-4-4 4"></path><path d="M12 2v13"></path></svg>
                                 Share this deal · save ${dealInfo(prod).saving.toFixed(3)} BHD
@@ -4932,28 +4932,23 @@
         const CHECKED_BIG_GAPS = new Set([
         ]);
         function dealInfo(prod) {
+            // One rule (2026-11-29, John): every card showing a green saving
+            // badge gets the share button, in every tab:
+            //  - "Save X BHD" (2+ shops, one cheaper): kind "shops";
+            //  - "Lowest price yet" / "Down from X" (cheaper than last
+            //    week): kind "week".
+            // A gap over 2.5x is shared only once checked (CHECKED_BIG_GAPS,
+            // John's rule: check it, and if it is the same bottle add it).
             const offers = RETAILER_KEYS.map(k => ({ k, v: shopPrice(prod, k) })).filter(o => o.v !== null);
             if (!offers.length) return null;
             offers.sort((a, b) => a.v - b.v);
             const lo = offers[0], hi = offers[offers.length - 1];
-            // 1) Two shops, clear gap: "Shop A charges X, Shop B charges Y".
-            // A gap of more than 2.5x is almost always two different products
-            // matched as one (e.g. a gift pack or a case), so never share it.
-            // (Was 1.8x; raised 2026-11-29: Belvedere 75cl really is 39.600 at
-            // BMMI and 77.760 at A&E, checked on A&E's own page.)
-            // John's rule (2026-11-29): big gaps are the point of the app, so
-            // a gap over 2.5x is CHECKED on the shops' own sites, and when it
-            // really is the same bottle its name goes in CHECKED_BIG_GAPS and
-            // it is shared like any other deal. A mismatch gets fixed in
-            // merge.py instead (e.g. Akashi blended vs single malt).
+            const checked = CHECKED_BIG_GAPS.has(prod.name);
             const gap = hi.v - lo.v;
-            if (offers.length >= 2 && gap >= 0.5 && (hi.v <= 2.5 * lo.v || CHECKED_BIG_GAPS.has(prod.name))) return { kind: "shops", lo, hi, saving: gap };
-            // 2) Otherwise (2026-11-29, John couldn't find the button: only 1
-            // of 51 drops had two shops): this week against last week.
+            if (offers.length >= 2 && gap > 0.0005 && (hi.v <= 2.5 * lo.v || checked)) return { kind: "shops", lo, hi, saving: gap };
             const prev = Number(prod.price_last_seen);
-            if (prod.price_trend === "down" && prev > 0) {
-                const drop = prev - lo.v;
-                if (drop >= 0.25 && prev <= 1.8 * lo.v) return { kind: "week", lo, prev, saving: drop };
+            if (prod.price_trend === "down" && prev > lo.v && (prod.price_weeks_tracked || 0) >= 2 && (prev <= 2.5 * lo.v || checked)) {
+                return { kind: "week", lo, prev, saving: prev - lo.v };
             }
             return null;
         }
