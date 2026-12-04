@@ -1,21 +1,5 @@
 [
   {
-    "name": "ABSOLUT VODKA BLUE 1LTR",
-    "price_bhd": 24.2,
-    "in_stock": true,
-    "url": "https://www.nhscbahrain.com/Spirits-NHSC-bahrain/Absolut-Vodka-Blue-1Ltr-Nhsc-Bahrain?limit=100",
-    "retailer": "NHSC",
-    "category": "Vodka"
-  },
-  {
-    "name": "ABSOLUT VODKA BLUE 75CL",
-    "price_bhd": 18.0,
-    "in_stock": true,
-    "url": "https://www.nhscbahrain.com/Spirits-NHSC-bahrain/Absolut-Vodka-75cl-Nhsc-Bahrain-blue?limit=100",
-    "retailer": "NHSC",
-    "category": "Vodka"
-  },
-  {
     "name": "AFTERSHOCK RED 70CL",
     "price_bhd": 13.2,
     "in_stock": true,
@@ -584,14 +568,6 @@
     "category": "Other Spirits"
   },
   {
-    "name": "GIBSON'S GIN 70CL",
-    "price_bhd": 7.92,
-    "in_stock": true,
-    "url": "https://www.nhscbahrain.com/Spirits-NHSC-bahrain/Gibson's-Gin-Nhsc-Bahrain?limit=100",
-    "retailer": "NHSC",
-    "category": "Gin"
-  },
-  {
     "name": "GIBSON'S GIN BLOOD ORANGE 1 LTR",
     "price_bhd": 11.0,
     "in_stock": true,
@@ -769,7 +745,7 @@
   },
   {
     "name": "HOT SHOT IRISH 17% 4 X 30ML",
-    "price_bhd": 3.0,
+    "price_bhd": 5.0,
     "in_stock": true,
     "url": "https://www.nhscbahrain.com/Spirits-NHSC-bahrain/HOTSHOT-IRISH-17-4-X-30ML-nhsc-bahrain?limit=100",
     "retailer": "NHSC",
@@ -777,7 +753,7 @@
   },
   {
     "name": "HOT SHOT TEQUILA 40% 4X30ML",
-    "price_bhd": 3.0,
+    "price_bhd": 5.0,
     "in_stock": true,
     "url": "https://www.nhscbahrain.com/Spirits-NHSC-bahrain/HOTSHOT,TEQUILA,40,4,30,ML,nhsc,bahrain?limit=100",
     "retailer": "NHSC",
@@ -785,7 +761,7 @@
   },
   {
     "name": "INCHMURRIN MADEIRA SINGLE MALT WHISKY 70CL",
-    "price_bhd": 58.9,
+    "price_bhd": 20.0,
     "in_stock": true,
     "url": "https://www.nhscbahrain.com/Spirits-NHSC-bahrain/Inchmurrin-Madeira-Single-Malt-Whisky-Nhsc-Bahrain?limit=100",
     "retailer": "NHSC",
@@ -904,14 +880,6 @@
     "category": "Whisky"
   },
   {
-    "name": "KINGSTON GIN 70CL",
-    "price_bhd": 6.3,
-    "in_stock": true,
-    "url": "https://www.nhscbahrain.com/Spirits-NHSC-bahrain/Kingston-Gin-Nhsc-Bahrain-7?limit=100",
-    "retailer": "NHSC",
-    "category": "Gin"
-  },
-  {
     "name": "KLIPDRIFT EXPORT BRANDY 75CL",
     "price_bhd": 9.9,
     "in_stock": true,
@@ -985,7 +953,7 @@
   },
   {
     "name": "MIS AMIGOS STRAWBERRY CREAM TEQUILA 70CL",
-    "price_bhd": 5.5,
+    "price_bhd": 3.5,
     "in_stock": true,
     "url": "https://www.nhscbahrain.com/Spirits-NHSC-bahrain/MIS-AMIGOS-STRAWBERRY-CREAM-70-CL-nhsc-bahrain?limit=100",
     "retailer": "NHSC",
@@ -1201,7 +1169,7 @@
   },
   {
     "name": "ROYAL SALUTE 21 YEARS OLD 70CL",
-    "price_bhd": 147.999,
+    "price_bhd": 77.0,
     "in_stock": true,
     "url": "https://www.nhscbahrain.com/Spirits-NHSC-bahrain/Royal-Salute-21-Years-Old-70cl-Nhsc-Bahrain?limit=100",
     "retailer": "NHSC",
@@ -1228,6 +1196,22 @@
     "price_bhd": 8.4,
     "in_stock": true,
     "url": "https://www.nhscbahrain.com/Spirits-NHSC-bahrain/ROYAL-STAG-WHISKY-1LTR-nhsc-bahrain?limit=100",
+    "retailer": "NHSC",
+    "category": "Whisky"
+  },
+  {
+    "name": "ROYAL STAG WHISKY 37.5CL",
+    "price_bhd": 3.3,
+    "in_stock": true,
+    "url": "https://www.nhscbahrain.com/Spirits-NHSC-bahrain/Royal-Stag-Whisky-Nhsc-Bahrain-37?limit=100",
+    "retailer": "NHSC",
+    "category": "Whisky"
+  },
+  {
+    "name": "ROYAL STAG WHISKY 75CL",
+    "price_bhd": 6.3,
+    "in_stock": true,
+    "url": "https://www.nhscbahrain.com/Spirits-NHSC-bahrain/Royal-Stag-Whisky-Nhsc-Bahrain?limit=100",
     "retailer": "NHSC",
     "category": "Whisky"
   },
@@ -1265,7 +1249,7 @@
   },
   {
     "name": "SUZE LIQUEUR DE GENTIANE 70CL",
-    "price_bhd": 8.0,
+    "price_bhd": 15.4,
     "in_stock": true,
     "url": "https://www.nhscbahrain.com/Spirits-NHSC-bahrain/SUZE-LIQUEUR-DE-GENTIANE-70CL-nhsc-bahrain?limit=100",
     "retailer": "NHSC",
@@ -1305,7 +1289,7 @@
   },
   {
     "name": "TITO'S HANDMADE VODKA 1.75 LTR",
-    "price_bhd": 28.999,
+    "price_bhd": 18.0,
     "in_stock": true,
     "url": "https://www.nhscbahrain.com/Spirits-NHSC-bahrain/Tito's-Handmade-Vodka-175-Nhsc-Bahrain?limit=100",
     "retailer": "NHSC",
@@ -1361,11 +1345,43 @@
   },
   {
     "name": "ZERO HOUR WHISKY 75CL",
-    "price_bhd": 6.5,
+    "price_bhd": 7.7,
     "in_stock": true,
     "url": "https://www.nhscbahrain.com/Spirits-NHSC-bahrain/zero-Hour-Whisky-Nhsc-Bahrain?limit=100",
     "retailer": "NHSC",
     "category": "Whisky"
+  },
+  {
+    "name": "BEAR BEER 12% 24 X 50CL CANS",
+    "price_bhd": 22.499,
+    "in_stock": true,
+    "url": "https://www.nhscbahrain.com/Beers-nhsc-bahrain/Bear-Beer-12-24-x-50cl-Cans-Nhsc-Bahrain?limit=100",
+    "retailer": "NHSC",
+    "category": "Beer"
+  },
+  {
+    "name": "CARLING 24 X 50CL CANS",
+    "price_bhd": 22.0,
+    "in_stock": true,
+    "url": "https://www.nhscbahrain.com/Beers-nhsc-bahrain/Carling-Beer-Nhsc-Bahrain?limit=100",
+    "retailer": "NHSC",
+    "category": "Beer"
+  },
+  {
+    "name": "ROYAL DUTCH 20% 20 X 25CL BOTTLES",
+    "price_bhd": 13.2,
+    "in_stock": true,
+    "url": "https://www.nhscbahrain.com/Beers-nhsc-bahrain/ROYAL-DUTCH-20-X-25CL-Bottles-nhsc-bahrain?limit=100",
+    "retailer": "NHSC",
+    "category": "Beer"
+  },
+  {
+    "name": "ROYAL DUTCH PREMIUM SUPER STRONG BEER 12% 24 X 33CL CANS",
+    "price_bhd": 16.5,
+    "in_stock": true,
+    "url": "https://www.nhscbahrain.com/Beers-nhsc-bahrain/ROYAL-DUTCH-PREMIUM-SUPER-STRONG-BEER-12-24-X-33CL-Cans-nhsc-bahrain?limit=100",
+    "retailer": "NHSC",
+    "category": "Beer"
   },
   {
     "name": "ADOBE ORGANIC CHARDONNAY 75CL",
@@ -1380,6 +1396,14 @@
     "price_bhd": 7.7,
     "in_stock": true,
     "url": "https://www.nhscbahrain.com/wines-wine/Adobe-Merlot-Organic-75cl-Nhsc-Bahrain?limit=100",
+    "retailer": "NHSC",
+    "category": "Wine"
+  },
+  {
+    "name": "ALLEGRANZA CHARDONNAY 75CL",
+    "price_bhd": 3.5,
+    "in_stock": true,
+    "url": "https://www.nhscbahrain.com/wines-wine/Allegranza-Chardonnay-Nhsc-Bahrain?limit=100",
     "retailer": "NHSC",
     "category": "Wine"
   },
@@ -1505,7 +1529,7 @@
   },
   {
     "name": "CHATEAU LA TOUR DE MONS MARGAUX ROUGE 75CL",
-    "price_bhd": 32.2,
+    "price_bhd": 15.0,
     "in_stock": true,
     "url": "https://www.nhscbahrain.com/wines-wine/Chateau-La-Tour-De-Mons-Margaux-Rouge?limit=100",
     "retailer": "NHSC",
@@ -1521,7 +1545,7 @@
   },
   {
     "name": "CHATEAU LAROQUE AOC ST EMILION ROUGE 75CL",
-    "price_bhd": 36.3,
+    "price_bhd": 22.0,
     "in_stock": true,
     "url": "https://www.nhscbahrain.com/wines-wine/CHATEAU-LAROQUE-AOC-ST-EMILION-ROUGE-75CL-nhsc-bahrain?limit=100",
     "retailer": "NHSC",
@@ -1537,7 +1561,7 @@
   },
   {
     "name": "CHATEAU MOULIN DE BRION 75CL",
-    "price_bhd": 9.9,
+    "price_bhd": 5.5,
     "in_stock": true,
     "url": "https://www.nhscbahrain.com/wines-wine/Chateau-Moulin-de-Brion-75cl-nhsc-bahrain?limit=100",
     "retailer": "NHSC",
@@ -1873,7 +1897,7 @@
   },
   {
     "name": "GIORGIO & GIANNI PINOT GRIGIO 75CL",
-    "price_bhd": 5.0,
+    "price_bhd": 3.5,
     "in_stock": true,
     "url": "https://www.nhscbahrain.com/wines-wine/Giorgio-Gianni-Pinot-Grigio-Nhsc-Bahrain?limit=100",
     "retailer": "NHSC",
@@ -2121,7 +2145,7 @@
   },
   {
     "name": "NEDERBURG HERITAGE HEROES ANCHORMAN OLD VINE CHENIN BLANC 75CL",
-    "price_bhd": 9.0,
+    "price_bhd": 15.4,
     "in_stock": true,
     "url": "https://www.nhscbahrain.com/wines-wine/NEDERBURG-HERITAGE-HEROES-ANCHORMAN-75CL-nhsc-bahrain?limit=100",
     "retailer": "NHSC",
@@ -2129,7 +2153,7 @@
   },
   {
     "name": "NEDERBURG HERITAGE HEROES MOTORCYCLE MARVEL RHONE-STYLE RED BLEND 75CL",
-    "price_bhd": 9.0,
+    "price_bhd": 15.4,
     "in_stock": true,
     "url": "https://www.nhscbahrain.com/wines-wine/NEDERBURG-HERITAGE-HEROES-MOTORCYCLE-MARVEL-75CL-nhsc-bahrain?limit=100",
     "retailer": "NHSC",
@@ -2200,10 +2224,26 @@
     "category": "Wine"
   },
   {
+    "name": "OVERMEER GRAND CRU CASK 5LTR",
+    "price_bhd": 14.3,
+    "in_stock": true,
+    "url": "https://www.nhscbahrain.com/wines-wine?product_id=2456&limit=100",
+    "retailer": "NHSC",
+    "category": "Wine"
+  },
+  {
     "name": "OVERMEER RED CASK 5LTR",
     "price_bhd": 14.3,
     "in_stock": true,
     "url": "https://www.nhscbahrain.com/wines-wine/Overmeer-Red-Cask-Nhsc-Bahrain?limit=100",
+    "retailer": "NHSC",
+    "category": "Wine"
+  },
+  {
+    "name": "OVERMEER SWEET ROS\u00c9 CASK 5LTR",
+    "price_bhd": 14.3,
+    "in_stock": true,
+    "url": "https://www.nhscbahrain.com/wines-wine/Overmeer-Sweet-Rose-Cask-Nhsc-Bahrain?limit=100",
     "retailer": "NHSC",
     "category": "Wine"
   },
@@ -2273,7 +2313,7 @@
   },
   {
     "name": "PRIEUR DE MEYNEY 2018 ST ESTEPHE 75CL",
-    "price_bhd": 26.4,
+    "price_bhd": 13.2,
     "in_stock": true,
     "url": "https://www.nhscbahrain.com/wines-wine/Prieur-De-Meyney-2018-St-Estephe-75cl-Nhsc-Bahrain?limit=100",
     "retailer": "NHSC",
@@ -2512,6 +2552,14 @@
     "category": "Wine"
   },
   {
+    "name": "TABLE MOUNTAIN MERLOT 75CL",
+    "price_bhd": 3.0,
+    "in_stock": true,
+    "url": "https://www.nhscbahrain.com/wines-wine/Table-Mountain-Merlot-Nhsc-Bahrain?limit=100",
+    "retailer": "NHSC",
+    "category": "Wine"
+  },
+  {
     "name": "TABLE MOUNTAIN SAUVIGNON BLANC 75CL",
     "price_bhd": 3.0,
     "in_stock": true,
@@ -2569,7 +2617,7 @@
   },
   {
     "name": "TWO OCEANS SAUVIGNON BLANC 75CL",
-    "price_bhd": 5.0,
+    "price_bhd": 3.2,
     "in_stock": true,
     "url": "https://www.nhscbahrain.com/wines-wine/Two-Oceans-Sauvignon-Blanc-Nhsc-Bahrain?limit=100",
     "retailer": "NHSC",
@@ -2580,6 +2628,14 @@
     "price_bhd": 11.0,
     "in_stock": true,
     "url": "https://www.nhscbahrain.com/wines-wine/Villa-Huesgen-Riesling-By-The-Glass-Nhsc-Bahrain?limit=100",
+    "retailer": "NHSC",
+    "category": "Wine"
+  },
+  {
+    "name": "VITE MIA PRIMITIVO NEGROAMARO 75CL",
+    "price_bhd": 5.999,
+    "in_stock": true,
+    "url": "https://www.nhscbahrain.com/wines-wine/Farmers-Of-Wine-Primitivo-Negroamaro-Nhsc-Bahrain?limit=100",
     "retailer": "NHSC",
     "category": "Wine"
   },
@@ -2638,5 +2694,85 @@
     "url": "https://www.nhscbahrain.com/wines-wine/WILDEBERG-TERROIRS-SAUVIGNON-BLANC-WO-STELLENBOSCH-75CL-nhsc-bahrain?limit=100",
     "retailer": "NHSC",
     "category": "Wine"
+  },
+  {
+    "name": "CHAMPAGNE DE ST GALL ROSE PREMIER CRU 75CL",
+    "price_bhd": 37.4,
+    "in_stock": true,
+    "url": "https://www.nhscbahrain.com/Champagne-nhsc-bahrain?product_id=2458&limit=100",
+    "retailer": "NHSC",
+    "category": "Champagne"
+  },
+  {
+    "name": "LANSON LE BLANC DE BLANCS CHAMPAGNE 75CL",
+    "price_bhd": 44.0,
+    "in_stock": true,
+    "url": "https://www.nhscbahrain.com/Champagne-nhsc-bahrain/LANSON-LE-BLANC-DE-BLANCS-75CL-nhsc-bahrain?limit=100",
+    "retailer": "NHSC",
+    "category": "Champagne"
+  },
+  {
+    "name": "LANSON LE WHITE LABEL SEC CHAMPAGNE 75CL",
+    "price_bhd": 35.2,
+    "in_stock": true,
+    "url": "https://www.nhscbahrain.com/Champagne-nhsc-bahrain/LANSON-LE-WHITE-LABEL-SEC-75CL-nhsc-bahrain?limit=100",
+    "retailer": "NHSC",
+    "category": "Champagne"
+  },
+  {
+    "name": "J.C LE ROUX LA FLEURETTE ROS\u00c9 75CL",
+    "price_bhd": 5.5,
+    "in_stock": true,
+    "url": "https://www.nhscbahrain.com/Sparkling-Wine/J-C-le-Roux-La-Fleurette-Ros\u00e9-75cl-Nhsc-Bahrain?limit=100",
+    "retailer": "NHSC",
+    "category": "Champagne"
+  },
+  {
+    "name": "J.C LE ROUX LE CHANSON ROUGE 75CL",
+    "price_bhd": 5.5,
+    "in_stock": true,
+    "url": "https://www.nhscbahrain.com/Sparkling-Wine?product_id=1946&limit=100",
+    "retailer": "NHSC",
+    "category": "Champagne"
+  },
+  {
+    "name": "J.C. LE ROUX LE DOMAINE 75CL",
+    "price_bhd": 5.5,
+    "in_stock": true,
+    "url": "https://www.nhscbahrain.com/Sparkling-Wine?product_id=1945&limit=100",
+    "retailer": "NHSC",
+    "category": "Champagne"
+  },
+  {
+    "name": "NEDERBURG CUVEE BRUT 75CL",
+    "price_bhd": 4.4,
+    "in_stock": true,
+    "url": "https://www.nhscbahrain.com/Sparkling-Wine/NEDERBURG-CUVEE-BRUT-75CL-nhsc-bahrain?limit=100",
+    "retailer": "NHSC",
+    "category": "Champagne"
+  },
+  {
+    "name": "PONGRACZ METHODE CAP CLASSIQUE ROS\u00c9 75CL",
+    "price_bhd": 12.1,
+    "in_stock": true,
+    "url": "https://www.nhscbahrain.com/Sparkling-Wine?product_id=1955&limit=100",
+    "retailer": "NHSC",
+    "category": "Champagne"
+  },
+  {
+    "name": "VOGA PROSECCO ROS\u00c9 75CL",
+    "price_bhd": 7.2,
+    "in_stock": true,
+    "url": "https://www.nhscbahrain.com/Sparkling-Wine?product_id=1940&limit=100",
+    "retailer": "NHSC",
+    "category": "Champagne"
+  },
+  {
+    "name": "VOGA PROSECCO SPUMANTE 75CL",
+    "price_bhd": 7.2,
+    "in_stock": true,
+    "url": "https://www.nhscbahrain.com/Sparkling-Wine?product_id=1939&limit=100",
+    "retailer": "NHSC",
+    "category": "Champagne"
   }
 ]
