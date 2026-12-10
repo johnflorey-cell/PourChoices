@@ -2,7 +2,7 @@
   {
     "name": "Aberlour 12 Year Old Double Cask Malt Whisky",
     "price_bhd": 57.75,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.africanandeastern.com/aberlour-12-year-old-double-cask-malt-whisky-1857582657?search=&page=1&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -162,7 +162,7 @@
   {
     "name": "Catena Cabernet Sauvignon",
     "price_bhd": 15.74,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.africanandeastern.com/catena-cabernet-sauvignon.html?search=&page=1&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -772,7 +772,7 @@
   {
     "name": "Gaja Promis 75cl",
     "price_bhd": 62.12,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.africanandeastern.com/Gaja-Promis-75cl?search=&page=1&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -852,7 +852,7 @@
   {
     "name": "Grand Bateau Blanc 2021",
     "price_bhd": 15.45,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.africanandeastern.com/grand-bateau-blanc-2021.html?search=&page=1&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -1122,7 +1122,7 @@
   {
     "name": "Le Carillon De Rouget Pomerol 2019",
     "price_bhd": 29.84,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.africanandeastern.com/Le-Carillon-De-Rouget-Pomerol-2019?search=&page=2&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -1762,7 +1762,7 @@
   {
     "name": "Santa Margherita Pinot Grigio",
     "price_bhd": 12.055,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.africanandeastern.com/santa-margherita-pinot-grigio.html?search=&page=2&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -2410,10 +2410,10 @@
     "category": "Whisky"
   },
   {
-    "name": "Absolut Vodka Sweden Original 1L",
+    "name": "Absolut Vodka Sweden Original 1L + Free Highball Glass",
     "price_bhd": 22.41,
     "in_stock": true,
-    "url": "https://www.africanandeastern.com/absolut-vodka-sweden-original-1l?search=&page=3&limit=100",
+    "url": "https://www.africanandeastern.com/absolut-vodka-sweden-original-1l-Vap?search=&page=3&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
     "was_bhd": null,
@@ -2422,7 +2422,7 @@
   {
     "name": "Absolut Vodka Sweden Original 75cl",
     "price_bhd": 16.87,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.africanandeastern.com/Absolut-vodka-75cl?search=&page=3&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -2710,6 +2710,16 @@
     "category": "Wine"
   },
   {
+    "name": "Chivas Regal 12YO1L + 2 Free Tumbler Glasses",
+    "price_bhd": 67.24,
+    "in_stock": true,
+    "url": "https://www.africanandeastern.com/chivas-regal-scotch-whisky-scotland-12yo-blended-1L-vap?search=&page=3&limit=100",
+    "retailer": "African & Eastern",
+    "promo": null,
+    "was_bhd": null,
+    "category": "Whisky"
+  },
+  {
     "name": "Chivas Regal Charles Leclerc 16YO Blended Scotch Whisky 1L",
     "price_bhd": 94.745,
     "in_stock": true,
@@ -2724,16 +2734,6 @@
     "price_bhd": 87.04,
     "in_stock": true,
     "url": "https://www.africanandeastern.com/Chivas-Regal-Crystalgold-1L ?search=&page=3&limit=100",
-    "retailer": "African & Eastern",
-    "promo": null,
-    "was_bhd": null,
-    "category": "Whisky"
-  },
-  {
-    "name": "Chivas Regal Scotch Whisky Scotland 12YO Blended 1L",
-    "price_bhd": 67.24,
-    "in_stock": true,
-    "url": "https://www.africanandeastern.com/chivas-regal-scotch-whisky-scotland-12yo-blended-1l-1584115284?search=&page=3&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
     "was_bhd": null,
@@ -3532,7 +3532,7 @@
   {
     "name": "Teremana Blanco Tequila",
     "price_bhd": 41.6,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.africanandeastern.com/Teremana-Blanco-Tequila?search=&page=4&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -4112,7 +4112,7 @@
   {
     "name": "Beefeater Pink Strawberry Gin",
     "price_bhd": 15.17,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://www.africanandeastern.com/beefeater-pink-gin.html?search=&page=5&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -4202,7 +4202,7 @@
   {
     "name": "Gin Mare Mediterranean Gin",
     "price_bhd": 39.42,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://www.africanandeastern.com/gin-mare.html?search=&page=5&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -4322,7 +4322,7 @@
   {
     "name": "Matusalem Rum Platino",
     "price_bhd": 13.35,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.africanandeastern.com/matusalem-rum-platino.html?search=&page=5&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -4362,7 +4362,7 @@
   {
     "name": "Mumm Cordon Rouge Champagne 75cl",
     "price_bhd": 37.84,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.africanandeastern.com/Mumm-Cordon-Rouge-Champagne?search=&page=5&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -4532,7 +4532,7 @@
   {
     "name": "Jose Cuervo Reserva de la Familia Tequila",
     "price_bhd": 114.08,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.africanandeastern.com/Cuervo-Reserva-de-la-Familia.html?search=&page=5&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -5392,7 +5392,7 @@
   {
     "name": "The Kraken Black Spiced Rum",
     "price_bhd": 20.6,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.africanandeastern.com/the-kraken-black-spiced-rum.html?search=&page=6&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -6312,7 +6312,7 @@
   {
     "name": "Roxton Red by Brampton",
     "price_bhd": 16.11,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://www.africanandeastern.com/roxton-red-by-brampton.html?search=&page=7&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -6862,7 +6862,7 @@
   {
     "name": "Johnnie Walker Black Label 12 Year Old Blended Scotch Whisky 50cl",
     "price_bhd": 36.575,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.africanandeastern.com/Johnnie-Walker-Black-Label-12-Year-Old-Blended-Scotch-Whisky-50cl?search=&page=7&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -7890,10 +7890,10 @@
     "category": "Wine"
   },
   {
-    "name": "The Glenlivet 12 Year Old Single Malt Scotch Whisky",
+    "name": "The Glenlivet 12 Year Old Single Malt Scotch Whisky + Free Glasses",
     "price_bhd": 38.57,
     "in_stock": true,
-    "url": "https://www.africanandeastern.com/The-Glenlivet-12-Scotch-Whisky.html?search=&page=8&limit=100",
+    "url": "https://www.africanandeastern.com/the-glenlivet-12-year-old-single-malt-scotch-whisky-free-glasses?search=&page=8&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
     "was_bhd": null,
@@ -8822,7 +8822,7 @@
   {
     "name": "Gaja Pieve Santa Restituta Brunello di Montalcino",
     "price_bhd": 95.7,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.africanandeastern.com/Gaja-Pieve-Santa-Restituta-Brunello-di-Montalcino?search=&page=9&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -8952,7 +8952,7 @@
   {
     "name": "Aim\u00e9 Roquesante Ros\u00e9 Cotes des Provence",
     "price_bhd": 9.28,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://www.africanandeastern.com/Aime-Roquesante-Rose-Cotes-des-Provence?search=&page=9&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -9042,7 +9042,7 @@
   {
     "name": "La Celia Reserva Chardonnay",
     "price_bhd": 8.175,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.africanandeastern.com/la-celia-reserva-chardonnay.html?search=&page=10&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -9122,7 +9122,7 @@
   {
     "name": "Leyda Reserva Chardonnay",
     "price_bhd": 7.5,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.africanandeastern.com/leyda-reserva-chardonnay.html?search=&page=10&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -9882,7 +9882,7 @@
   {
     "name": "Arrogant Frog Pinot Noir",
     "price_bhd": 8.5,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.africanandeastern.com/arrogant-frog-pinot-noir-75cl?search=&page=10&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -10212,7 +10212,7 @@
   {
     "name": "Graffigna Genuine Collection Pinot Grigio",
     "price_bhd": 6.05,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.africanandeastern.com/graffigna-genuine-collection-pinot-grigio.html?search=&page=11&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -10352,7 +10352,7 @@
   {
     "name": "Elixio by Graffigna Chardonnay",
     "price_bhd": 4.75,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://www.africanandeastern.com/elixio-by-graffigna-chardonnay.html?search=&page=11&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -10502,7 +10502,7 @@
   {
     "name": "GatoNegro Sauvignon Blanc",
     "price_bhd": 4.425,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.africanandeastern.com/Gato-Negro-Sauv-Blanc.html?search=&page=11&limit=100",
     "retailer": "African & Eastern",
     "promo": null,
@@ -10922,7 +10922,7 @@
   {
     "name": "Douglas Green Sauvignon Blanc",
     "price_bhd": 7.875,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.africanandeastern.com/Douglas-Green-Sauvignon-Blanc?search=&page=11&limit=100",
     "retailer": "African & Eastern",
     "promo": null,

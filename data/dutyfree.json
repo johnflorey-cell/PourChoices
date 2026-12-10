@@ -12,6 +12,12 @@
     "url": "https://bdutyfree.com/arrival/ballantines-finest-scotch-whisky-5cl-476194.html"
   },
   {
+    "name": "Smirnoff No.21 Red Vodka 5cl",
+    "price_bhd": 3.0,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/smirnoff-red-vodka-5cl-442294.html"
+  },
+  {
     "name": "Absolut Original Vodka 5cl",
     "price_bhd": 3.0,
     "in_stock": true,
@@ -36,18 +42,6 @@
     "url": "https://bdutyfree.com/arrival/greygoose-original-5cl-464555.html"
   },
   {
-    "name": "Jack Daniel's Old No.7 Tennessee Whiskey 5cl",
-    "price_bhd": 4.0,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/jack-daniels-old-no-7-tennessee-whiskey-5cl-574673.html"
-  },
-  {
-    "name": "Jameson Triple Distilled Irish Whiskey 5cl",
-    "price_bhd": 4.0,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/jameson-triple-distilled-irish-whiskey-5cl-588607.html"
-  },
-  {
     "name": "Johnnie Walker Black Label 12YO Blended Scotch Whisky 5cl",
     "price_bhd": 4.0,
     "in_stock": true,
@@ -64,6 +58,24 @@
     "price_bhd": 4.0,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/glenlivet-master-distillers-malt-5cl-476201.html"
+  },
+  {
+    "name": "Jack Daniel's Old No.7 Tennessee Whiskey 5cl",
+    "price_bhd": 4.0,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/jack-daniels-old-no-7-tennessee-whiskey-5cl-574673.html"
+  },
+  {
+    "name": "Beronia Viura Rioja Wine 75cl",
+    "price_bhd": 4.0,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/beronia-viura-rioja-wine-75cl-581649.html"
+  },
+  {
+    "name": "Jameson Triple Distilled Irish Whiskey 5cl",
+    "price_bhd": 4.0,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/jameson-triple-distilled-irish-whiskey-5cl-588607.html"
   },
   {
     "name": "Chivas Regal XV Blended Scotch Whisky 5cl",
@@ -106,12 +118,6 @@
     "price_bhd": 5.4,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/porcupine-ridge-syrah-wine-75cl-559375.html"
-  },
-  {
-    "name": "Porcupine Ridge Merlot Wine 75cl",
-    "price_bhd": 5.4,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/porcupine-ridge-merlot-wine-75cl-559376.html"
   },
   {
     "name": "Silk & Spice Red Blend Wine 75cl",
@@ -198,12 +204,6 @@
     "url": "https://bdutyfree.com/arrival/the-olive-grove-chardonnay-2024-darenberg-wine-75cl-589952.html"
   },
   {
-    "name": "Bottega Lemon Spritz Italian Cocktail 75cl",
-    "price_bhd": 6.3,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/bottega-lemon-spritz-75cl-573585.html"
-  },
-  {
     "name": "Los Vascos Cabernet Sauvignon Wine 75cl",
     "price_bhd": 6.4,
     "in_stock": true,
@@ -258,10 +258,22 @@
     "url": "https://bdutyfree.com/arrival/laroche-de-chevaliere-rose-wine-75cl-463809.html"
   },
   {
+    "name": "Da Luca Prosecco Sparkling Rose Wine 75cl",
+    "price_bhd": 6.8,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/da-luca-prosecco-rose-sparkling-w-75cl-466084.html"
+  },
+  {
     "name": "Frescobaldi Massovivo Toscana IGT Vermentino Tenuta Ammiragli Wine 75cl",
     "price_bhd": 6.8,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/tenuta-ammiraglia-massovivo-toscana-wine-75cl-564901.html"
+  },
+  {
+    "name": "Schieferkopf Riesling Trocken 2023 Wine 75cl",
+    "price_bhd": 6.8,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/schieferkopf-riesling-trocken-2023-wine-75cl-589953.html"
   },
   {
     "name": "Da Luca Prosecco Sparkling Wine 75cl",
@@ -270,22 +282,10 @@
     "url": "https://bdutyfree.com/arrival/da-luca-prosecco-sparkling-w-75cl-466083.html"
   },
   {
-    "name": "Ch\u00e2teau Ste Michelle Riesling Wine 75cl",
-    "price_bhd": 6.8,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/chateau-ste-michelle-riesling-wine-75cl-491133.html"
-  },
-  {
     "name": "Sandeman White Porto 1L",
     "price_bhd": 7.0,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/sandeman-white-porto-1l-560346.html"
-  },
-  {
-    "name": "Sandeman Porto Fine Tawny Wine 1L",
-    "price_bhd": 7.0,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/sandeman-porto-fine-tawny-wine-1l-560344.html"
   },
   {
     "name": "Dugladze Mukuzani Dry Red Wine 75cl",
@@ -298,12 +298,6 @@
     "price_bhd": 7.2,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/chateau-ste-michelle-chardonay-wine-75cl-491142.html"
-  },
-  {
-    "name": "Rapaura Springs Reserve Sauvignon Blanc Wine 75cl",
-    "price_bhd": 7.4,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/rapaura-springs-reserve-sauvignon-blanc-wine-75cl-571287.html"
   },
   {
     "name": "Absolut Vodka Miniature Mix 5x5cl",
@@ -324,28 +318,34 @@
     "url": "https://bdutyfree.com/arrival/m-chapoutier-cotes-du-rhone-2023-wine-75cl-592073.html"
   },
   {
-    "name": "Chateau Los Boldos Gran Reserva Carmenere Wine 75cl",
-    "price_bhd": 7.5,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/chateau-los-boldos-gran-reserva-carmenere-75cl-560356.html"
-  },
-  {
     "name": "Jacob's Creek Reserve Chardonnay Wine 75cl",
     "price_bhd": 7.5,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/jacobs-creek-res-chardonnay-wine-75cl-240152.html"
   },
   {
-    "name": "Jacob's Creek Reserve Shiraz Wine 75cl",
-    "price_bhd": 7.5,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/jacobs-creek-reserve-shiraz-wine-75cl-240155.html"
-  },
-  {
     "name": "Mommessin Brouilly Wine 75cl",
     "price_bhd": 7.5,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/boisset-mommessin-brouilly-wine-75cl-542642.html"
+  },
+  {
+    "name": "Chateau Los Boldos Gran Reserva Carmenere Wine 75cl",
+    "price_bhd": 7.5,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/chateau-los-boldos-gran-reserva-carmenere-75cl-560356.html"
+  },
+  {
+    "name": "Altos Ibericos Rioja Torres 2021 Wine 75cl",
+    "price_bhd": 7.5,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/altos-ibericos-rioja-torres-wine-75cl-589950.html"
+  },
+  {
+    "name": "Oyster Bay Sauvignon Blanc Wine 75cl",
+    "price_bhd": 7.5,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/oyster-bay-sauvignon-blanc-75cl-294511.html"
   },
   {
     "name": "Ch\u00e2teau Grand Barail Montagne Sait-Emilion 2022 Wine 75cl",
@@ -372,6 +372,12 @@
     "url": "https://bdutyfree.com/arrival/chateau-ksara-le-prieure-rouge-wine-75cl-590982.html"
   },
   {
+    "name": "Villa Antinori Bianco Toscana Wine 75cl",
+    "price_bhd": 7.6,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/villa-antinori-bianco-toscana-wine-75cl-329487.html"
+  },
+  {
     "name": "Marques Casa Concha Merlot Wine 75cl",
     "price_bhd": 7.6,
     "in_stock": true,
@@ -388,12 +394,6 @@
     "price_bhd": 7.6,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/ksara-blanc-de-lobservatoire-wine-75cl-590981.html"
-  },
-  {
-    "name": "Wincarnis Original Ginger Wine 1L",
-    "price_bhd": 7.7,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/wincarnis-original-ginger-wine-1l-290983.html"
   },
   {
     "name": "Smirnoff No.21 Red Vodka 1L",
@@ -438,28 +438,22 @@
     "url": "https://bdutyfree.com/arrival/st-remy-vsop-brandy-1ltr-43740.html"
   },
   {
-    "name": "Helderberg Winery Reserve Stellenbosch Wine 75cl",
+    "name": "Oyster Bay Pinot Noir Wine 75cl",
     "price_bhd": 8.0,
     "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/helderberg-winery-reserve-stellenbosch-2022-75cl-559369.html"
-  },
-  {
-    "name": "Captain Morgan Black Rum 1L",
-    "price_bhd": 8.1,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/captain-morgan-black-spiced-rum-1l-18799.html"
-  },
-  {
-    "name": "Captain Morgan Original Spiced Rum 1L",
-    "price_bhd": 8.1,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/captain-morgan-spiced-rum-1ltr-119171.html"
+    "url": "https://bdutyfree.com/arrival/oyster-bay-pinot-noir-75cl-294512.html"
   },
   {
     "name": "Stolichnaya Premium Vodka 1L",
     "price_bhd": 8.1,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/stolichnaya-premium-vodka-1ltr-361255.html"
+  },
+  {
+    "name": "Captain Morgan Original Spiced Rum 1L",
+    "price_bhd": 8.1,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/captain-morgan-spiced-rum-1ltr-119171.html"
   },
   {
     "name": "Colome Torrontes Wine 75cl",
@@ -516,16 +510,10 @@
     "url": "https://bdutyfree.com/arrival/bacardi-limon-rum-1ltr-152399.html"
   },
   {
-    "name": "Masi Campofiorin Nectar Angelorum Hominibus Wine 75cl",
+    "name": "Bacardi Razz Rum 1L",
     "price_bhd": 8.6,
     "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/masi-campofiorin-nectar-angelorum-hominibus-2020-75cl-559512.html"
-  },
-  {
-    "name": "Bacardi White Rum 1L",
-    "price_bhd": 8.6,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/bacardi-white-rum-1l-44821.html"
+    "url": "https://bdutyfree.com/arrival/bacardi-razz-rum-1ltr-204585.html"
   },
   {
     "name": "Faustino Rioja Crianza Wine 75cl",
@@ -546,12 +534,6 @@
     "url": "https://bdutyfree.com/arrival/boisset-fleurie-grandes-mises-wine-75cl-542640.html"
   },
   {
-    "name": "Cap Maritime South Coastal Pinot Noir Wine 75cl",
-    "price_bhd": 8.9,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/cap-maritime-coastal-pinot-noir-2023-75cl-559371.html"
-  },
-  {
     "name": "Rapaura Springs Reserve Pinot Noir Wine 75cl",
     "price_bhd": 9.0,
     "in_stock": true,
@@ -564,28 +546,10 @@
     "url": "https://bdutyfree.com/arrival/cossetti-gavi-di-gavi-wine-75cl-577815.html"
   },
   {
-    "name": "Fishbone Black Range Shiraz Wine 75cl",
-    "price_bhd": 9.1,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/fishbone-black-range-shiraz-2022-wine-75cl-590872.html"
-  },
-  {
     "name": "Gordon's London Dry Gin 1L",
     "price_bhd": 9.1,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/the-original-gordons-dry-gin-1l-43058.html"
-  },
-  {
-    "name": "Ch\u00e2teau Belair Lussac Sant-Emilion 2020 75cl",
-    "price_bhd": 9.1,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/chateau-bel-air-lussac-saint-emilion-2019-75cl-559152.html"
-  },
-  {
-    "name": "Fishbone Black Range Sauvignon Blanc Wine 75cl",
-    "price_bhd": 9.1,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/fishbone-black-range-sauvignon-blanc-2023-wine-75cl-590871.html"
   },
   {
     "name": "Smirnoff No.57 Blue Vodka 1L",
@@ -594,10 +558,10 @@
     "url": "https://bdutyfree.com/arrival/smirnoff-blue-vodka-1ltr-26365.html"
   },
   {
-    "name": "Terrazas De Los Andes Reserva Chardonnay Wine 75cl",
+    "name": "Absolut Vodka 1L",
     "price_bhd": 9.3,
     "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/terrazas-de-los-andes-reserva-chardonnay-wine-75cl-588552.html"
+    "url": "https://bdutyfree.com/arrival/absolut-1l-60140.html"
   },
   {
     "name": "Terrazas De Los Andes Reserva Malbec Wine 75cl",
@@ -618,16 +582,22 @@
     "url": "https://bdutyfree.com/arrival/label-5-bourbon-barrel-scotch-whisky-1l-521148.html"
   },
   {
-    "name": "Porto Cruz Ruby Port Wine 75cl",
+    "name": "Jameson Triple Distilled Irish Whiskey 50cl",
     "price_bhd": 9.5,
     "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/porto-cruz-ruby-port-wine-75cl-590984.html"
+    "url": "https://bdutyfree.com/arrival/jameson-triple-distilled-irish-whiskey-50cl-588610.html"
   },
   {
     "name": "Bodegas Caro Amancaya Wine 75cl",
     "price_bhd": 9.5,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/bodegas-caro-amancaya-wine-75cl-476400.html"
+  },
+  {
+    "name": "Porto Cruz Ruby Port Wine 75cl",
+    "price_bhd": 9.5,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/porto-cruz-ruby-port-wine-75cl-590984.html"
   },
   {
     "name": "Yering Station Village Chardonnay Wine 75cl",
@@ -654,16 +624,16 @@
     "url": "https://bdutyfree.com/arrival/jim-beam-kentucky-whiskey-1l-60077.html"
   },
   {
-    "name": "Bottega Ripasso Valpollicella Superiore Wine 75cl",
-    "price_bhd": 9.8,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/bottega-ripasso-valpollicella-superiore-wine-75cl-561654.html"
-  },
-  {
     "name": "Jose Cuervo Especial Gold Tequila 1L",
     "price_bhd": 9.8,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/jose-cuervo-especial-gold-tequila-1l-56540.html"
+  },
+  {
+    "name": "Bottega Ripasso Valpollicella Superiore Wine 75cl",
+    "price_bhd": 9.8,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/bottega-ripasso-valpollicella-superiore-wine-75cl-561654.html"
   },
   {
     "name": "Framingham Classic Riesling 75cl",
@@ -672,16 +642,16 @@
     "url": "https://bdutyfree.com/arrival/framingham-classic-riesling-75cl-591715.html"
   },
   {
+    "name": "Casa Ferreirinha Callabriga Douro Tinto Wine 75cl",
+    "price_bhd": 10.0,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/casa-ferreirinha-callabriga-douro-tinto-2022-75cl-591716.html"
+  },
+  {
     "name": "Dewar's White Label Blended Scotch Whisky 1L",
     "price_bhd": 10.0,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/dewars-white-label-whisky-1l-44027.html"
-  },
-  {
-    "name": "Gordon's Premium Pink Gin 1L",
-    "price_bhd": 10.0,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/gordons-pink-gin-1ltr-442289.html"
   },
   {
     "name": "Heineken Beer Cans 12x33cl",
@@ -690,22 +660,22 @@
     "url": "https://bdutyfree.com/arrival/heineken-beer-12x33cl-177757.html"
   },
   {
-    "name": "Casa Ferreirinha Callabriga Douro Tinto Wine 75cl",
+    "name": "Gordon's Premium Pink Gin 1L",
     "price_bhd": 10.0,
     "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/casa-ferreirinha-callabriga-douro-tinto-2022-75cl-591716.html"
-  },
-  {
-    "name": "Sandeman Founder's Reserve Porto Wine 1L",
-    "price_bhd": 10.0,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/sandeman-founders-reserve-porto-wine-1l-560347.html"
+    "url": "https://bdutyfree.com/arrival/gordons-pink-gin-1ltr-442289.html"
   },
   {
     "name": "Montes Alpha Cabernet Sauvignon Wine 75cl",
     "price_bhd": 10.0,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/montes-alpha-cabernet-sauvignon-wine-75cl-564893.html"
+  },
+  {
+    "name": "Cockburn's Special Reserve Port 1L",
+    "price_bhd": 10.0,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/cockburns-special-reserve-port-1l-577806.html"
   },
   {
     "name": "Budweiser Beer Cans 12X 35.5cl",
@@ -720,16 +690,16 @@
     "url": "https://bdutyfree.com/arrival/mud-house-otago-pinot-noir-wine-75cl-463814.html"
   },
   {
-    "name": "Ch\u00e2teau Roquetaillade Le Bernet Blanc Graves Wine 75cl",
-    "price_bhd": 10.2,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/chateau-roquetaillade-le-bernet-blanc-graves-75cl-557135.html"
-  },
-  {
     "name": "Ch\u00e2teau Sainte Marguerite Symphonie Rose Wine 75cl",
     "price_bhd": 10.2,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/chateau-sainte-marguerite-symphonie-rose-75cl-578324.html"
+  },
+  {
+    "name": "Ch\u00e2teau Roquetaillade Le Bernet Blanc Graves Wine 75cl",
+    "price_bhd": 10.2,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/chateau-roquetaillade-le-bernet-blanc-graves-75cl-557135.html"
   },
   {
     "name": "St Michael-Eppan Pinot Grigio Wine 75cl",
@@ -762,6 +732,12 @@
     "url": "https://bdutyfree.com/arrival/absolut-citron-1l-60144.html"
   },
   {
+    "name": "Absolut Vanilia Vodka1L",
+    "price_bhd": 10.4,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/absolut-vanilia-vodka-1ltr-203603.html"
+  },
+  {
     "name": "Absolut Raspberri Vodka 1L",
     "price_bhd": 10.4,
     "in_stock": true,
@@ -778,12 +754,6 @@
     "price_bhd": 10.4,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/massaya-blanc-seqaa-valley-lebanon-wine-75cl-586167.html"
-  },
-  {
-    "name": "Absolut Tabasco Vodka 1L",
-    "price_bhd": 10.4,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/absolut-tabasco-vodka-1l-592584.html"
   },
   {
     "name": "Bossiet Antonin Rodet Chablis Wine 75cl",
@@ -804,6 +774,12 @@
     "url": "https://bdutyfree.com/arrival/prunotto-barbera-dalba-2023-wine-75cl-592072.html"
   },
   {
+    "name": "Cutty Sark Blended Scotch Whisky 1L",
+    "price_bhd": 10.5,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/cutty-sark-blended-scotch-whisky-1l-521146.html"
+  },
+  {
     "name": "Batasiolo Gavi Di Gavi Wine 75cl",
     "price_bhd": 10.5,
     "in_stock": true,
@@ -822,16 +798,16 @@
     "url": "https://bdutyfree.com/arrival/st-remy-xo-brandy-1ltr-215541.html"
   },
   {
+    "name": "Lapostolle Cuvee Alexandre Merlot Wine 75cl",
+    "price_bhd": 10.8,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/lapostolle-cuvee-alexandre-merlot-wine-75cl-564892.html"
+  },
+  {
     "name": "Marques De Riscal Reserva Rioja Wine 75cl",
     "price_bhd": 10.8,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/marques-de-riscal-reserva-75cl-281810.html"
-  },
-  {
-    "name": "Taylor's Port Late Bottled Vintage Wine 1L",
-    "price_bhd": 10.8,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/taylors-lbv-port-1ltr-361254.html"
   },
   {
     "name": "Villa Antinori Rosso Toscana Wine 75cl",
@@ -852,16 +828,16 @@
     "url": "https://bdutyfree.com/arrival/dominio-fournier-cosecha-wine-75cl-560032.html"
   },
   {
-    "name": "Bottega Prosecco Gold Sparkling Wine 75cl",
-    "price_bhd": 11.0,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/bottega-prosecco-gold-sparkling-wine-75cl-290142.html"
-  },
-  {
     "name": "Bottega Prosecco Rose Sparkling Wine 75cl",
     "price_bhd": 11.0,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/bottega-prosecco-rose-sparkling-w-75cl-376728.html"
+  },
+  {
+    "name": "Bottega Prosecco Gold Sparkling Wine 75cl",
+    "price_bhd": 11.0,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/bottega-prosecco-gold-sparkling-wine-75cl-290142.html"
   },
   {
     "name": "Kim Crawford Marlborough Sauvignon Blanc Wine 75cl",
@@ -882,22 +858,34 @@
     "url": "https://bdutyfree.com/arrival/ixsir-altitudes-blanc-2023-wine-75cl-586098.html"
   },
   {
-    "name": "Ixsir Altitudes Rouge 2020 Wine 75cl",
-    "price_bhd": 11.0,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/ixsir-altitudes-rouge-2020-wine-75cl-586099.html"
-  },
-  {
     "name": "Framingham Pinot Noir Wine 75cl",
     "price_bhd": 11.0,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/framingham-pinot-noir-wine-75cl-560355.html"
   },
   {
+    "name": "Ixsir Altitudes Rouge 2020 Wine 75cl",
+    "price_bhd": 11.0,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/ixsir-altitudes-rouge-2020-wine-75cl-586099.html"
+  },
+  {
     "name": "Dugladze Saperavi Reserve Wine 75cl",
     "price_bhd": 11.0,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/dugladze-saperavi-reserve-wine-75cl-590979.html"
+  },
+  {
+    "name": "Antinori Peppoli Chianti Classico 2023 Wine 75cl",
+    "price_bhd": 11.4,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/antinori-pepp-chianti-clas-wine-75cl-329488.html"
+  },
+  {
+    "name": "Ch\u00e2teau D'Esclans Whispering Angel Wine 75cl",
+    "price_bhd": 11.4,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/whispering-angel-rose-wine-75cl-352048.html"
   },
   {
     "name": "Thistledown Thorny Devil Old Vine Grenache Wine 75cl",
@@ -996,6 +984,12 @@
     "url": "https://bdutyfree.com/arrival/rock-angel-rose-wine-75cl-586018.html"
   },
   {
+    "name": "Baileys Original Irish Cream Liqueur 1L",
+    "price_bhd": 12.6,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/baileys-original-irish-cream-liqueur-1l-42120.html"
+  },
+  {
     "name": "Louis Jadot Pinot Noir Bourgogne Wine 75cl",
     "price_bhd": 12.7,
     "in_stock": true,
@@ -1068,10 +1062,10 @@
     "url": "https://bdutyfree.com/arrival/campo-viejo-gran-res-wine-75cl-387670.html"
   },
   {
-    "name": "Bushmills Original Irish Whiskey 1L",
-    "price_bhd": 13.7,
+    "name": "Bacardi Cuatro 4YO Rum 1L",
+    "price_bhd": 13.8,
     "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/bushmills-original-whiskey-1l-45329.html"
+    "url": "https://bdutyfree.com/arrival/bacardi-cuatro-4yo-rum-1ltr-464545.html"
   },
   {
     "name": "Jack Daniel's Fire Tennessee Whiskey 1L",
@@ -1092,22 +1086,28 @@
     "url": "https://bdutyfree.com/arrival/jack-daniels-old-no-7-tennessee-whiskey-1l-60178.html"
   },
   {
-    "name": "Jack Daniel's Tennessee Honey Tennessee Whiskey 1L",
-    "price_bhd": 13.9,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/jack-daniels-honey-whiskey-1ltr-360447.html"
-  },
-  {
     "name": "Faustino I Gran Reserva Rioja Wine 75cl",
     "price_bhd": 13.9,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/faustino-i-gran-reserva-rioja-wine-75cl-564905.html"
   },
   {
+    "name": "Jack Daniel's Tennessee Honey Tennessee Whiskey 1L",
+    "price_bhd": 13.9,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/jack-daniels-honey-whiskey-1ltr-360447.html"
+  },
+  {
     "name": "PORTO CRUZ TAWNY 10YO WINE 75CL",
     "price_bhd": 14.0,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/porto-cruz-10-port-wine-75cl-590985.html"
+  },
+  {
+    "name": "Pascal Jolivet Sancerre Wine 75cl",
+    "price_bhd": 14.0,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/pascal-jolivet-sancerre-wine-75cl-329477.html"
   },
   {
     "name": "Jameson Triple Distilled Irish Whiskey 1L",
@@ -1224,6 +1224,12 @@
     "url": "https://bdutyfree.com/arrival/chateau-grand-barrail-lamarzelle-figeac-2010-75cl-542675.html"
   },
   {
+    "name": "Beehive VSOP Brandy Triple Pack 3x1L",
+    "price_bhd": 16.6,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/beehive-vsop-brandy-triple-3x1ltr-507915.html"
+  },
+  {
     "name": "Jose Cuervo Tradicional Gold Tequila 1L",
     "price_bhd": 16.6,
     "in_stock": true,
@@ -1252,12 +1258,6 @@
     "price_bhd": 17.0,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/teachers-whisky-triple-3x1l-409643.html"
-  },
-  {
-    "name": "Jameson Triple Triple Marsala Cask Edition Irish Whiskey 1L",
-    "price_bhd": 17.5,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/jameson-triple-triple-marsala-cask-edition-irish-whiskey-1l-578319.html"
   },
   {
     "name": "Belvedere Pure Vodka 1L",
@@ -1290,12 +1290,6 @@
     "url": "https://bdutyfree.com/arrival/catena-alta-malbec-wine-75cl-564889.html"
   },
   {
-    "name": "The Botanist Hebridean Strength Islay Dry Gin 70cl",
-    "price_bhd": 18.0,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/the-botanist-hebridean-strength-gin-70cl-545805.html"
-  },
-  {
     "name": "Bombay Sapphire Premier Cru Tuscan Juniper Gin 1L",
     "price_bhd": 18.0,
     "in_stock": true,
@@ -1308,28 +1302,22 @@
     "url": "https://bdutyfree.com/arrival/bacardi-rum-multi-triple-pack-3x1ltr-393431.html"
   },
   {
-    "name": "Ukiyo Japanese Blossom Gin 70cl",
-    "price_bhd": 18.1,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/ukiyo-japanese-blossom-gin-70cl-557391.html"
-  },
-  {
     "name": "Whyte & Mackay Blended Scotch Whisky Triple Pack 3x1L",
     "price_bhd": 18.2,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/whyte-mackay-whisky-triple-3x1ltr-423931.html"
   },
   {
+    "name": "The Famous Grouse Finest Blended Scotch Whisky Triple Pack 3x1L",
+    "price_bhd": 18.2,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/famous-grouse-whisky-3x1ltr-512421.html"
+  },
+  {
     "name": "Comando G Rozas 1er Cru 2023 Wine 75cl",
     "price_bhd": 18.5,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/comando-g-rozas-1er-cru-2023-wine-75cl-592066.html"
-  },
-  {
-    "name": "Toki Suntory Japanese Blended Whisky 1L",
-    "price_bhd": 18.6,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/toki-suntory-whisky-1l-496503.html"
   },
   {
     "name": "Chivas Regal 12YO Blended Scotch Whisky 1L",
@@ -1380,28 +1368,10 @@
     "url": "https://bdutyfree.com/arrival/taylors-10yo-tawny-port-75cl-463819.html"
   },
   {
-    "name": "Hendrick's Amazonia Gin 1L",
-    "price_bhd": 19.4,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/hendricks-amazonia-gin-1ltr-528093.html"
-  },
-  {
     "name": "Hendrick's Sunspell Gin 1L",
     "price_bhd": 19.4,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/hendricks-sunspell-gin-1l-578248.html"
-  },
-  {
-    "name": "Mo\u00ebt & Chandon Brut Imperial Champagne 75cl",
-    "price_bhd": 19.4,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/moet-chandon-imperial-75cl-53198.html"
-  },
-  {
-    "name": "Monkey Shoulder Blended Malt Scotch Whisky 1L",
-    "price_bhd": 19.5,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/monkey-shoulder-whisky-1ltr-372215.html"
   },
   {
     "name": "Piper Heidsieck Cuvee Brut Champagne 75cl",
@@ -1426,12 +1396,6 @@
     "price_bhd": 20.1,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/batasiolo-barolo-docg-wine-75cl-463825.html"
-  },
-  {
-    "name": "Monkey 47 Travellers Compendium Gin 50cl",
-    "price_bhd": 20.3,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/monkey-47-travellers-compendium-gin-50cl-578327.html"
   },
   {
     "name": "Johnnie Walker Red Label Blended Scotch Whisky Triple Pack 3x1L",
@@ -1500,28 +1464,40 @@
     "url": "https://bdutyfree.com/arrival/veuve-clicquot-yellow-label-75cl-284010.html"
   },
   {
-    "name": "Taittinger Brut Reserve Champagne 75cl",
-    "price_bhd": 22.0,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/taittinger-brut-reserve-champagne-75cl-491840.html"
-  },
-  {
-    "name": "Boekenhoutskloof Stellenbosch Cabernet Sauvignon Wine 75cl",
-    "price_bhd": 22.1,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/boekenhoutskloof-stellenbosch-cabernet-sauvignon-2020-75cl-559368.html"
-  },
-  {
     "name": "Mo\u00ebt & Chandon Nectar Imperial Champagne 75cl",
     "price_bhd": 22.2,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/moet-chandon-nectar-imp-champagne-75cl-491091.html"
   },
   {
+    "name": "Chivas Regal 13YO Extra Rum Cask Blended Scotch Whisky 1L",
+    "price_bhd": 22.4,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/chivas-regal-13yo-extra-rum-cask-1ltr-509602.html"
+  },
+  {
+    "name": "Chivas Regal 13YO Extra Shery Cask Blended Scotch Whisky 1L",
+    "price_bhd": 22.4,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/chivas-regal-13yo-extra-shery-cask-1ltr-509601.html"
+  },
+  {
+    "name": "Chablis 1er Cru Vaillons Domaine Raoul Gautherin 2023 Wine 75cl",
+    "price_bhd": 22.5,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/chablis-1er-cru-vaillons-domaine-raoul-gautherin-2022-wine75cl-588876.html"
+  },
+  {
     "name": "Dewar's 15YO Blended Scotch Whisky 1L",
     "price_bhd": 22.7,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/dewars-15yo-whisky-1ltr-408634.html"
+  },
+  {
+    "name": "D'Arenberg The Dead Arm Shiraz Wine 75cl",
+    "price_bhd": 22.8,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/darenberg-the-dead-arm-shiraz-wine-75cl-581420.html"
   },
   {
     "name": "Ch\u00e2teau Ormes de Pez 2022 Wine 75cl",
@@ -1536,12 +1512,6 @@
     "url": "https://bdutyfree.com/arrival/courvoisier-vs-cognac-1l-43396.html"
   },
   {
-    "name": "Masi Nectar Costasera Amarone Classico 2020 Wine 75cl",
-    "price_bhd": 23.0,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/masi-nectar-costasera-amarone-classico-2018-75cl-559513.html"
-  },
-  {
     "name": "EPC BLANC DE NOIRS BRUT CHAMPAGNE 75CL",
     "price_bhd": 23.1,
     "in_stock": true,
@@ -1554,22 +1524,28 @@
     "url": "https://bdutyfree.com/arrival/greygoose-vodka-1ltr-181787.html"
   },
   {
+    "name": "Absolut Vodka Triple Pack 3x1L",
+    "price_bhd": 23.4,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/absolut-vodka-triple-pack-3x1ltr-504287.html"
+  },
+  {
     "name": "Johnnie Walker Double Black Scotch Whisky 1L",
     "price_bhd": 23.4,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/johnnie-walker-double-black-scotch-whisky-1l-306262.html"
   },
   {
-    "name": "Don Julio Blanco Tequila 75cl",
-    "price_bhd": 23.5,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/don-julio-blanco-tequila-75cl-269299.html"
-  },
-  {
     "name": "Maison Champy Premier Cru Savigny Le Beaune Aux Vergelesses 2022 Wine 75cl",
     "price_bhd": 23.5,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/maison-champy-premier-cru-savigny-le-beaune-aux-vergelesses-wine-75cl-578418.html"
+  },
+  {
+    "name": "Don Julio Blanco Tequila 75cl",
+    "price_bhd": 23.5,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/don-julio-blanco-tequila-75cl-269299.html"
   },
   {
     "name": "Casa Ferreirinha Quinta da Leda Douro Tinto 2022 75cl",
@@ -1608,16 +1584,10 @@
     "url": "https://bdutyfree.com/arrival/the-glenlivet-12yo-rum-cask-selection-single-malt-scotch-whisky-1l-586351.html"
   },
   {
-    "name": "Ridge Three Valleys Sonoma County 2022 Wine 75cl",
+    "name": "Castelgiocondo Frescobaldi Brunello De Montalcino Wine 75cl",
     "price_bhd": 24.5,
     "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/ridge-three-valleys-sonoma-county-2022-wine-75cl-596113.html"
-  },
-  {
-    "name": "Maison Gautier VS Cognac 1L",
-    "price_bhd": 24.8,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/gautier-vs-cognac-1l-530723.html"
+    "url": "https://bdutyfree.com/arrival/castelgiocondo-frescobaldi-brunello-de-montalcino-wine-75cl-580585.html"
   },
   {
     "name": "Bottega Brunello Montalcino DOCG 75cl",
@@ -1626,16 +1596,16 @@
     "url": "https://bdutyfree.com/arrival/bottega-brunello-montalcino-docg-75cl-565165.html"
   },
   {
+    "name": "Maison Gautier VS Cognac 1L",
+    "price_bhd": 24.8,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/gautier-vs-cognac-1l-530723.html"
+  },
+  {
     "name": "Wakefield St. Andrews Shiraz Clare Valley Wine 75cl",
     "price_bhd": 25.0,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/wakefield-st-andrews-shiraz-clare-valley-wine-75cl-586097.html"
-  },
-  {
-    "name": "Le Petit Clos 2018 Wine 75cl",
-    "price_bhd": 25.0,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/le-petit-clos-clos-apalta-2018-75cl-559154.html"
   },
   {
     "name": "Ch\u00e2teau Carbonnieux Blanc Grand Cru Classe De Graves 2021/2023 Wine 75cl",
@@ -1698,12 +1668,6 @@
     "url": "https://bdutyfree.com/arrival/taittinger-brut-rose-champagne-75cl-491839.html"
   },
   {
-    "name": "Jack Daniel's Old No.7 Tennessee Whiskey 2X1L & Gentleman Jack 375ml",
-    "price_bhd": 27.8,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/jack-daniels-old-no-7-tennessee-whiskey-2x1l-gentleman-jack-375ml-313669.html"
-  },
-  {
     "name": "Veuve Clicquot Ros\u00e9 Champagne 75cl",
     "price_bhd": 27.9,
     "in_stock": true,
@@ -1732,12 +1696,6 @@
     "price_bhd": 28.8,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/jameson-irish-whiskey-triple-pack-3x1l-527542.html"
-  },
-  {
-    "name": "Beluga Special Edition Transatlantic Racing Vodka 1L",
-    "price_bhd": 28.8,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/beluga-special-edition-transatlantic-racing-vodka-1l-557852.html"
   },
   {
     "name": "Chateau Du Tertre Margaux 2023 Wine 75cl",
@@ -1812,28 +1770,22 @@
     "url": "https://bdutyfree.com/arrival/blason-de-levangile-pomerol-2020-75cl-542672.html"
   },
   {
-    "name": "Porseleinberg Swartland Syrah Wine 75cl",
-    "price_bhd": 31.5,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/porseleinberg-swartland-highbury-vintners-2020-75cl-559372.html"
-  },
-  {
     "name": "Antinori Pian Delle Vigne Brunello di Montalcino 2020 Wine 75cl",
     "price_bhd": 32.0,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/antinori-pian-delle-vigne-brunello-di-montalcino-2020-wine-75cl-586800.html"
   },
   {
-    "name": "Penfolds Bin 407 Cabernet Sauvignon Wine 75cl",
-    "price_bhd": 32.0,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/penfolds-bin-407-cabernet-sauvignon-2023-wine-75cl-592603.html"
-  },
-  {
     "name": "R\u00e9serve de Pichon Comtesse 2023 Pauillac Wine 75cl",
     "price_bhd": 32.0,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/reserve-de-pichon-comtesse-2023-pauillac-wine-75cl-587239.html"
+  },
+  {
+    "name": "Penfolds Bin 407 Cabernet Sauvignon Wine 75cl",
+    "price_bhd": 32.0,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/penfolds-bin-407-cabernet-sauvignon-2023-wine-75cl-592603.html"
   },
   {
     "name": "Veuve Clicquot Vintage Champagne 75cl",
@@ -1992,6 +1944,12 @@
     "url": "https://bdutyfree.com/arrival/chivas-regal-16yo-charles-leclerc-limited-edition-whisky-1l-592583.html"
   },
   {
+    "name": "Alion Ribera Del Duero 2020 Wine 75cl",
+    "price_bhd": 42.5,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/alion-ribera-del-duero-2020-wine-75cl-592063.html"
+  },
+  {
     "name": "Chateau Giscours Margaux GCC 2020 Wine 75cl",
     "price_bhd": 43.0,
     "in_stock": true,
@@ -2020,12 +1978,6 @@
     "price_bhd": 45.2,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/the-glenlivet-cask-masters-collection-16yo-single-malt-scotch-whisky-1l-586353.html"
-  },
-  {
-    "name": "Robert Mondavi Oakville Cabernet Sauvignon Wine 75cl",
-    "price_bhd": 45.3,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/robert-mondavi-oakville-cabernet-sauvignon-wine-75cl-597122.html"
   },
   {
     "name": "Don Julio Primavera Tequila 75cl",
@@ -2070,16 +2022,16 @@
     "url": "https://bdutyfree.com/arrival/domaine-guy-yvan-dufouleur-nuits-saint-georges-premier-cru-les-crots-2020-wine-75cl-590945.html"
   },
   {
-    "name": "Hibiki Harmony Master's Select Suntory Japanese Whisky 70cl",
-    "price_bhd": 46.1,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/hibiki-harmony-master-whisky-70cl-409641.html"
-  },
-  {
     "name": "Johnnie Walker Double Black Blended Scotch Whisky Triple Pack 3x1L",
     "price_bhd": 46.8,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/jw-double-black-whisky-triple-3x1ltr-487500.html"
+  },
+  {
+    "name": "Pintia Toro Vega Sicilia 2020 Wine 75cl",
+    "price_bhd": 47.0,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/pintia-toro-vega-sicilia-2020-wine-75cl-593457.html"
   },
   {
     "name": "Caiarossa 2018 Wine 75cl",
@@ -2142,6 +2094,12 @@
     "url": "https://bdutyfree.com/arrival/greygoose-vodka-triple-pack-3x1ltr-491080.html"
   },
   {
+    "name": "Domaine Christian Moreau Chablis Grand Cru Vaudeser 2022 Wine 75cl",
+    "price_bhd": 56.5,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/domaine-christian-moreau-chablis-grand-cru-vaudeser-2022-wine-75cl-593458.html"
+  },
+  {
     "name": "Penfolds RWT Bin 798 Barossa Valley Shiraz Wine 75cl",
     "price_bhd": 56.6,
     "in_stock": true,
@@ -2184,12 +2142,6 @@
     "url": "https://bdutyfree.com/arrival/chateau-duhart-milon-pauillac-grand-cru-classe-2018-75cl-542665.html"
   },
   {
-    "name": "Clos Apalta 2020 Wine 75cl",
-    "price_bhd": 61.5,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/clos-apalta-2020-75cl-559155.html"
-  },
-  {
     "name": "The Macallan Colour Collection 15YO Highland Single Malt Scotch Whisky 70cl",
     "price_bhd": 62.2,
     "in_stock": true,
@@ -2206,12 +2158,6 @@
     "price_bhd": 63.0,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/petrolo-galatrona-2021-wine-75cl-590941.html"
-  },
-  {
-    "name": "Glenfiddich 19YO Aston Martin F1 Single Malt Scotch Whisky 70cl",
-    "price_bhd": 64.0,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/glenfiddich-19yo-aston-martin-f1-single-malt-scotch-whisky-70ml-586150.html"
   },
   {
     "name": "Chateau Rauzan-Segla Margaux 2021 Wine 75cl",
@@ -2262,6 +2208,12 @@
     "url": "https://bdutyfree.com/arrival/chateau-quintus-2020-wine-75cl-590939.html"
   },
   {
+    "name": "Silver Oak Napa Valley Cabernet Sauvignon 2019 Wine 75cl",
+    "price_bhd": 77.5,
+    "in_stock": true,
+    "url": "https://bdutyfree.com/arrival/silver-oak-napa-valley-cabernet-sauvignon-2019-wine-75cl-596115.html"
+  },
+  {
     "name": "Ch\u00e2teau Smith Haut Lafitte Grand Cru Classe 2021 Wine 75cl",
     "price_bhd": 79.0,
     "in_stock": true,
@@ -2292,22 +2244,16 @@
     "url": "https://bdutyfree.com/arrival/chateau-lynch-bages-2017-pauillac-wine-75cl-587237.html"
   },
   {
-    "name": "Inglenook Napa Valley Rutherford California Rubicon 2016 Wine 75cl",
-    "price_bhd": 95.0,
+    "name": "Dom P\u00e9rignon Vintage Champagne 75cl",
+    "price_bhd": 90.0,
     "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/inglenook-napa-valley-rutherford-california-rubicon-2016-75cl-559159.html"
+    "url": "https://bdutyfree.com/arrival/dom-perignon-vintage-75cl-53202.html"
   },
   {
     "name": "Corton Charlemagne Grand Cru Blanc Fra Domaine Chapuis 2020 Wine 75cl",
     "price_bhd": 99.0,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/corton-charlemagne-grand-cru-blanc-fra-domaine-chapuis-2020-wine-75cl-588112.html"
-  },
-  {
-    "name": "Overture Opus One 2021 Wine 75cl",
-    "price_bhd": 101.0,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/overture-opus-one-2021-wine-75cl-574096.html"
   },
   {
     "name": "Royal Salute 21YO Blended Scotch Whisky 1L",
@@ -2320,12 +2266,6 @@
     "price_bhd": 109.5,
     "in_stock": true,
     "url": "https://bdutyfree.com/arrival/remy-martin-xo-cognac-1ltr-516233.html"
-  },
-  {
-    "name": "Peter Michael Les Pavots 2020 Wine 75cl",
-    "price_bhd": 115.0,
-    "in_stock": true,
-    "url": "https://bdutyfree.com/arrival/peter-michael-les-pavots-2020-75cl-559160.html"
   },
   {
     "name": "Hennessy XO Cognac 1L",
